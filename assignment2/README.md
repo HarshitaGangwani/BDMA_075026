@@ -6,7 +6,7 @@ Harshita Gangwani | 075026 | Section K
 2. Customer ordering and repeat-purchase behaviour.
 
 ## Dataset
-[Food Delivery NoSQL Database (MongoDB)](https://www.kaggle.com/datasets/generaterealdata/food-delivery-nosql-database-mongodb), synthetic data. Download the original archive from Kaggle. The archive contains MongoDB JSON arrays and JSONL alternatives. Raw redistribution is avoided because the licence has not been confirmed and the orders JSON exceeds GitHub's 100 MiB file limit.
+[Food Delivery Database](https://www.kaggle.com/datasets/generaterealdata/food-delivery-nosql-database-mongodb), synthetic data. Download the original archive from Kaggle. The archive contains MongoDB JSON arrays and JSONL alternatives. Raw redistribution is avoided because the licence has not been confirmed and the orders JSON exceeds GitHub's 100 MiB file limit.
 
 Extract the archive and import the six files in its mongodb folder into Food_Delivery_Project using Compass (JSON import). Map couriers.json to Couriers, customers.json to Customers, orders.json to Orders, restaurant_menu_items.json to Restaurant_Menu, restaurants.json to Restaurants and reviews.json to Reviews. Preserve BSON date and decimal types.
 
