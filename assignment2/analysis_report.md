@@ -27,4 +27,3 @@ Objective: help the CRM manager prioritize second-order conversion and evaluate 
 ## Validation and limitations
 The frequency bucket counts (3,899 + 17,215 + 17,854 + 16,154 + 2,648 + 363) reconcile to 58,133. Loyalty-tier counts also reconcile to 58,133. Repeat plus one-time counts reconcile to the same total. These are output checks, not a complete raw-data audit. No source records were modified. Repeat share is measured over the available observation period among customers with delivered orders, not a fixed-window retention rate. Spending is cumulative, not lifetime value. The dataset is synthetic and does not establish real-world trends or causal effects.
 
-AI assisted with query design and report drafting; the student executed the queries in Compass.
