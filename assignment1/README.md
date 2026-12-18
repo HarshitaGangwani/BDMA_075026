@@ -37,4 +37,4 @@ Import the raw JSON in Compass or run `mongosh "<private URI>" --file queries/cr
 
 The synthetic source does not represent actual demand or customer loyalty. Actual query results were executed by the student in Compass; the source checks are independent file-level calculations.
 
-AI was used to assist with synthetic dataset generation, query design and documentation; MongoDB queries were executed by the student.
+The student selected the hotel management domain, approved the five-collection data design, imported and validated the data, and executed the MongoDB queries; AI assisted with synthetic data generation, field and query design, and documentation.
