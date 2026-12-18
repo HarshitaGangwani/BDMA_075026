@@ -35,4 +35,6 @@ Five intentional errors were corrected: blank city, whitespace, uppercase email,
 ## Reproduce
 Import the raw JSON in Compass or run `mongosh "<private URI>" --file queries/create.js` from this folder in an empty Hotel_Data database. Run validate.js, clean.js, validate.js again and analysis.js (or each JSON pipeline in Compass). Keep the connection string private. [Execution guide](documentation/execution_guide.md).
 
-The synthetic source does not represent actual demand or customer loyalty. Actual query results were executed by the student in Compass; the source checks are independent file-level calculations. AI assisted with synthetic data generation, query design, reconciliation and documentation.
+The synthetic source does not represent actual demand or customer loyalty. Actual query results were executed by the student in Compass; the source checks are independent file-level calculations.
+
+AI was used to assist with synthetic dataset generation, query design and documentation; MongoDB queries were executed by the student.
