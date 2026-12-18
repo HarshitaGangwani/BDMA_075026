@@ -16,8 +16,8 @@ Orders.customer_id → Customers._id; Orders.restaurant_id → Restaurants._id; 
 ## Analysis
 [Runnable pipelines](queries/analysis.js) | [Query outputs](outputs/results.json) | [Analysis report](analysis_report.md)
 
-Execute queries 1–9 in order using mongosh with a private connection or paste each pipeline into Orders → Aggregations in Compass. Queries are read-only. Expected results include 58,133 customers with delivered orders, 54,234 repeat customers and New York with 83,778 delivered orders. Analysis uses the full imported observation period. Food subtotal is not profit; cuisine categories overlap; repeat share is not a fixed-window retention metric. Synthetic data cannot establish real market behaviour.
+Execute queries 1–9 in order using mongosh with a private connection or paste each pipeline into Orders → Aggregations in Compass. Queries are read-only. Expected results include 58,133 customers with delivered orders, 54,234 repeat customers and New York with 83,778 delivered orders. Analysis covers order placements from 1 January 2025 to 31 March 2026 (UTC). Food subtotal is not profit; cuisine categories overlap; repeat share is not a fixed-window retention metric. Synthetic data cannot establish real market behaviour.
 
-Preparation: delivered-order filters for sales and customer analysis, positive valid-date durations for delivery analysis, and a 500-order minimum for completion-rate ranking. Output reconciliation is documented in the report; full source validation remains pending.
+Preparation: delivered-order filters for sales and customer analysis, positive valid-date durations for delivery analysis, and a 500-order minimum for completion-rate ranking. Output reconciliation is documented in the report; targeted source validation is documented in [Data validation](documentation/data_validation.md). Live Atlas integrity has not been independently checked.
 
 AI assisted with pipeline design and documentation; the student executed the queries in Compass.
