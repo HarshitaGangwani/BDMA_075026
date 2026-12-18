@@ -16,10 +16,10 @@ Self-created synthetic dataset for a fictional hotel, covering 2025 bookings. Al
 [Raw dataset](data/raw/) · [Cleaned dataset](data/cleaned/) · [Generation method](documentation/generation.md) · [Data dictionary](documentation/data_dictionary.md) · [Sample documents](documentation/sample_documents.json)
 
 ## Relationships
-Guests and Rooms each link to many Bookings. Each booking has one payment and may have one review. [Relationship model and explanation](documentation/relationships.md).
+Guests and Rooms each link to many Bookings. Each booking has one payment and may have one review. [Relationship model and explanation](documentation/relationships.md). The [Compass data model screenshot](screenshots/11_relationship_model.webp) has also been included.
 
 ## Cleaning
-Five intentional errors were corrected: blank city, whitespace, uppercase email, inconsistent channel and invalid rating. No records were removed; one invalid rating is retained as null. [Cleaning log](documentation/cleaning.md) · [Source validation results](outputs/source_validation.json).
+Five intentional errors were corrected: blank city, whitespace, uppercase email, inconsistent channel and invalid rating. No records were removed; one invalid rating is retained as null. [Cleaning log](documentation/cleaning.md) · [Source validation results](outputs/source_validation.json). Compass confirmed five documents modified, all 4,380 retained and no broken references. [Before](screenshots/08_validation_before.webp) · [Cleaning](screenshots/09_cleaning.webp) · [After](screenshots/10_validation_after.webp) · [Database import](screenshots/00_database_import.webp).
 
 ## Analysis — final insights
 - 90% of bookings were completed; 10% were cancelled.
@@ -30,7 +30,7 @@ Five intentional errors were corrected: blank city, whitespace, uppercase email,
 - Paid revenue was ₹1,79,18,500, reconciling exactly with completed bookings; cancelled bookings had zero paid value.
 - 799 valid reviews averaged 3.00/5; 311 had ratings of 4 or 5.
 
-[Analysis report](analysis_report.md) · [Runnable queries](queries/) · [Actual Compass JSON outputs](outputs/results/) · [Seven query screenshots](screenshots/) · [Reconciliation](outputs/reconciliation.json)
+[Analysis report](analysis_report.md) · [Runnable queries](queries/) · [Actual Compass JSON outputs](outputs/results/) · [All Compass screenshots](screenshots/) · [Reconciliation](outputs/reconciliation.json)
 
 ## Reproduce
 Import the raw JSON in Compass or run `mongosh "<private URI>" --file queries/create.js` from this folder in an empty Hotel_Data database. Run validate.js, clean.js, validate.js again and analysis.js (or each JSON pipeline in Compass). Keep the connection string private. [Execution guide](documentation/execution_guide.md).
