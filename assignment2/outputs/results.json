@@ -1,0 +1,462 @@
+{
+  "city_performance": [
+    {
+      "_id": "New York",
+      "restaurants": 81,
+      "delivered_orders": 83778,
+      "food_sales": {
+        "$numberDecimal": "4229223.00"
+      }
+    },
+    {
+      "_id": "Los Angeles",
+      "restaurants": 64,
+      "delivered_orders": 49737,
+      "food_sales": {
+        "$numberDecimal": "2440055.11"
+      }
+    },
+    {
+      "_id": "Chicago",
+      "restaurants": 43,
+      "delivered_orders": 49615,
+      "food_sales": {
+        "$numberDecimal": "2386137.84"
+      }
+    },
+    {
+      "_id": "San Francisco",
+      "restaurants": 43,
+      "delivered_orders": 39336,
+      "food_sales": {
+        "$numberDecimal": "1965701.31"
+      }
+    },
+    {
+      "_id": "Austin",
+      "restaurants": 41,
+      "delivered_orders": 36185,
+      "food_sales": {
+        "$numberDecimal": "1802457.97"
+      }
+    },
+    {
+      "_id": "Seattle",
+      "restaurants": 34,
+      "delivered_orders": 32391,
+      "food_sales": {
+        "$numberDecimal": "1596572.31"
+      }
+    }
+  ],
+  "cuisine_performance": [
+    {
+      "_id": "Italian",
+      "restaurants": 94,
+      "delivered_orders": 94245,
+      "food_sales": {
+        "$numberDecimal": "4699391.67"
+      }
+    },
+    {
+      "_id": "Mexican",
+      "restaurants": 103,
+      "delivered_orders": 87797,
+      "food_sales": {
+        "$numberDecimal": "4427614.88"
+      }
+    },
+    {
+      "_id": "American",
+      "restaurants": 93,
+      "delivered_orders": 90758,
+      "food_sales": {
+        "$numberDecimal": "4384388.62"
+      }
+    },
+    {
+      "_id": "Indian",
+      "restaurants": 58,
+      "delivered_orders": 52503,
+      "food_sales": {
+        "$numberDecimal": "2699475.89"
+      }
+    },
+    {
+      "_id": "Japanese",
+      "restaurants": 49,
+      "delivered_orders": 51692,
+      "food_sales": {
+        "$numberDecimal": "2535876.25"
+      }
+    },
+    {
+      "_id": "Burgers",
+      "restaurants": 51,
+      "delivered_orders": 48356,
+      "food_sales": {
+        "$numberDecimal": "2361130.81"
+      }
+    },
+    {
+      "_id": "Pizza",
+      "restaurants": 40,
+      "delivered_orders": 44816,
+      "food_sales": {
+        "$numberDecimal": "2171793.62"
+      }
+    },
+    {
+      "_id": "Chinese",
+      "restaurants": 42,
+      "delivered_orders": 35794,
+      "food_sales": {
+        "$numberDecimal": "1785150.48"
+      }
+    },
+    {
+      "_id": "Mediterranean",
+      "restaurants": 39,
+      "delivered_orders": 33439,
+      "food_sales": {
+        "$numberDecimal": "1613572.45"
+      }
+    },
+    {
+      "_id": "Thai",
+      "restaurants": 40,
+      "delivered_orders": 29723,
+      "food_sales": {
+        "$numberDecimal": "1489199.63"
+      }
+    }
+  ],
+  "delivery_time": [
+    {
+      "city": "Seattle",
+      "total_delivered_orders": 32391,
+      "average_delivery_time": 49.56,
+      "fastest_delivery": 16,
+      "longest_delivery": 83
+    },
+    {
+      "city": "Los Angeles",
+      "total_delivered_orders": 49737,
+      "average_delivery_time": 49.56,
+      "fastest_delivery": 16,
+      "longest_delivery": 83
+    },
+    {
+      "city": "New York",
+      "total_delivered_orders": 83778,
+      "average_delivery_time": 49.54,
+      "fastest_delivery": 16,
+      "longest_delivery": 83
+    },
+    {
+      "city": "San Francisco",
+      "total_delivered_orders": 39336,
+      "average_delivery_time": 49.53,
+      "fastest_delivery": 16,
+      "longest_delivery": 83
+    },
+    {
+      "city": "Austin",
+      "total_delivered_orders": 36185,
+      "average_delivery_time": 49.5,
+      "fastest_delivery": 16,
+      "longest_delivery": 83
+    },
+    {
+      "city": "Chicago",
+      "total_delivered_orders": 49615,
+      "average_delivery_time": 49.45,
+      "fastest_delivery": 16,
+      "longest_delivery": 83
+    }
+  ],
+  "repeat_customers": [
+    {
+      "total_customers": 58133,
+      "repeat_customers": 54234,
+      "one_time_customers": 3899,
+      "average_orders_per_customer": 5.0064851289284915,
+      "average_customer_spend": {
+        "$numberDecimal": "286.1379681076152959592658214783342"
+      },
+      "repeat_customer_percentage": 93.29296612939294
+    }
+  ],
+  "loyalty_tier": [
+    {
+      "loyalty_tier": "Bronze",
+      "customers": 29040,
+      "average_orders": 5.025378787878788,
+      "average_customer_spend": {
+        "$numberDecimal": "287.0730137741046831955922865013774"
+      },
+      "repeat_customers": 27094
+    },
+    {
+      "loyalty_tier": "Silver",
+      "customers": 17513,
+      "average_orders": 5.018728944212871,
+      "average_customer_spend": {
+        "$numberDecimal": "287.8790926740135899046422657454462"
+      },
+      "repeat_customers": 16373
+    },
+    {
+      "loyalty_tier": "Platinum",
+      "customers": 2912,
+      "average_orders": 4.989354395604396,
+      "average_customer_spend": {
+        "$numberDecimal": "285.4823489010989010989010989010989"
+      },
+      "repeat_customers": 2714
+    },
+    {
+      "loyalty_tier": "Gold",
+      "customers": 8668,
+      "average_orders": 4.924203968620212,
+      "average_customer_spend": {
+        "$numberDecimal": "279.7077791878172588832487309644670"
+      },
+      "repeat_customers": 8053
+    }
+  ],
+  "order_frequency": [
+    {
+      "_id": 1,
+      "customers": 3899,
+      "average_orders": 1
+    },
+    {
+      "_id": 2,
+      "customers": 17215,
+      "average_orders": 2.5675864072030206
+    },
+    {
+      "_id": 4,
+      "customers": 17854,
+      "average_orders": 4.458104626414249
+    },
+    {
+      "_id": 6,
+      "customers": 16154,
+      "average_orders": 7.241611984647765
+    },
+    {
+      "_id": 11,
+      "customers": 2648,
+      "average_orders": 13.29191842900302
+    },
+    {
+      "_id": 21,
+      "customers": 363,
+      "average_orders": 30.768595041322314
+    }
+  ],
+  "customer_spending": [
+    {
+      "customer_type": "Repeat customer",
+      "customers": 54234,
+      "average_orders": 5.294520042777593,
+      "average_total_spend": {
+        "$numberDecimal": "302.6222917358114835711915034848988"
+      }
+    },
+    {
+      "customer_type": "One-time customer",
+      "customers": 3899,
+      "average_orders": 1,
+      "average_total_spend": {
+        "$numberDecimal": "56.84563477814824313926647858425237"
+      }
+    }
+  ],
+  "top_restaurants": [
+    {
+      "restaurant_id": "REST-1191",
+      "restaurant_name": "Theo's Grill",
+      "city": "Chicago",
+      "total_orders": 12897,
+      "food_sales": {
+        "$numberDecimal": "573054.87"
+      }
+    },
+    {
+      "restaurant_id": "REST-1201",
+      "restaurant_name": "The Urban Fork",
+      "city": "New York",
+      "total_orders": 8272,
+      "food_sales": {
+        "$numberDecimal": "413845.61"
+      }
+    },
+    {
+      "restaurant_id": "REST-1261",
+      "restaurant_name": "Bruno's Diner",
+      "city": "New York",
+      "total_orders": 6623,
+      "food_sales": {
+        "$numberDecimal": "352451.61"
+      }
+    },
+    {
+      "restaurant_id": "REST-1128",
+      "restaurant_name": "The Happy Pepper",
+      "city": "New York",
+      "total_orders": 5726,
+      "food_sales": {
+        "$numberDecimal": "305545.35"
+      }
+    },
+    {
+      "restaurant_id": "REST-1158",
+      "restaurant_name": "Diego's Kitchen",
+      "city": "San Francisco",
+      "total_orders": 4938,
+      "food_sales": {
+        "$numberDecimal": "231757.44"
+      }
+    },
+    {
+      "restaurant_id": "REST-1220",
+      "restaurant_name": "The Rustic Barrel",
+      "city": "San Francisco",
+      "total_orders": 4388,
+      "food_sales": {
+        "$numberDecimal": "209273.81"
+      }
+    },
+    {
+      "restaurant_id": "REST-1047",
+      "restaurant_name": "Rosa's Bar & Grill",
+      "city": "Los Angeles",
+      "total_orders": 4010,
+      "food_sales": {
+        "$numberDecimal": "173909.63"
+      }
+    },
+    {
+      "restaurant_id": "REST-1044",
+      "restaurant_name": "Paolo's Dining Room",
+      "city": "Chicago",
+      "total_orders": 3651,
+      "food_sales": {
+        "$numberDecimal": "173007.77"
+      }
+    },
+    {
+      "restaurant_id": "REST-1110",
+      "restaurant_name": "Theo's Eatery",
+      "city": "New York",
+      "total_orders": 3637,
+      "food_sales": {
+        "$numberDecimal": "164252.41"
+      }
+    },
+    {
+      "restaurant_id": "REST-1119",
+      "restaurant_name": "The Velvet Pepper",
+      "city": "Austin",
+      "total_orders": 3218,
+      "food_sales": {
+        "$numberDecimal": "154027.10"
+      }
+    }
+  ],
+  "completion_rate": [
+    {
+      "restaurant_id": "REST-1234",
+      "restaurant_name": "The Happy Fork",
+      "city": "Los Angeles",
+      "total_orders": 693,
+      "delivered_orders": 617,
+      "cancelled_orders": 76,
+      "completion_rate": 89.03318903318903
+    },
+    {
+      "restaurant_id": "REST-1187",
+      "restaurant_name": "Mateo's Grill",
+      "city": "Los Angeles",
+      "total_orders": 601,
+      "delivered_orders": 539,
+      "cancelled_orders": 62,
+      "completion_rate": 89.6838602329451
+    },
+    {
+      "restaurant_id": "REST-1154",
+      "restaurant_name": "Yara's Supper Club",
+      "city": "San Francisco",
+      "total_orders": 686,
+      "delivered_orders": 616,
+      "cancelled_orders": 70,
+      "completion_rate": 89.79591836734694
+    },
+    {
+      "restaurant_id": "REST-1244",
+      "restaurant_name": "Clara's Supper Club",
+      "city": "New York",
+      "total_orders": 511,
+      "delivered_orders": 459,
+      "cancelled_orders": 52,
+      "completion_rate": 89.82387475538161
+    },
+    {
+      "restaurant_id": "REST-1054",
+      "restaurant_name": "The Golden Oak",
+      "city": "Los Angeles",
+      "total_orders": 563,
+      "delivered_orders": 507,
+      "cancelled_orders": 56,
+      "completion_rate": 90.05328596802842
+    },
+    {
+      "restaurant_id": "REST-1131",
+      "restaurant_name": "The Silver Kettle",
+      "city": "Seattle",
+      "total_orders": 675,
+      "delivered_orders": 608,
+      "cancelled_orders": 67,
+      "completion_rate": 90.07407407407408
+    },
+    {
+      "restaurant_id": "REST-1025",
+      "restaurant_name": "The Velvet Table",
+      "city": "Austin",
+      "total_orders": 557,
+      "delivered_orders": 502,
+      "cancelled_orders": 55,
+      "completion_rate": 90.12567324955117
+    },
+    {
+      "restaurant_id": "REST-1094",
+      "restaurant_name": "The Little Fork",
+      "city": "Seattle",
+      "total_orders": 1584,
+      "delivered_orders": 1429,
+      "cancelled_orders": 155,
+      "completion_rate": 90.21464646464646
+    },
+    {
+      "restaurant_id": "REST-1098",
+      "restaurant_name": "Luca's Grill",
+      "city": "San Francisco",
+      "total_orders": 679,
+      "delivered_orders": 613,
+      "cancelled_orders": 66,
+      "completion_rate": 90.279823269514
+    },
+    {
+      "restaurant_id": "REST-1057",
+      "restaurant_name": "The Humble Hearth",
+      "city": "Los Angeles",
+      "total_orders": 543,
+      "delivered_orders": 491,
+      "cancelled_orders": 52,
+      "completion_rate": 90.42357274401473
+    }
+  ]
+}
