@@ -1,0 +1,8 @@
+[{
+  "_id": "cancelled",
+  "bookings": 150
+},
+{
+  "_id": "completed",
+  "bookings": 1350
+}]

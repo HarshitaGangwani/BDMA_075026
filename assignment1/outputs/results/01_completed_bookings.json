@@ -1,0 +1,60 @@
+[{
+  "_id": "B00003",
+  "guest_id": "G0003",
+  "room_id": "R003",
+  "booking_value": 32500
+},
+{
+  "_id": "B00006",
+  "guest_id": "G0006",
+  "room_id": "R006",
+  "booking_value": 32500
+},
+{
+  "_id": "B00027",
+  "guest_id": "G0027",
+  "room_id": "R027",
+  "booking_value": 32500
+},
+{
+  "_id": "B00054",
+  "guest_id": "G0054",
+  "room_id": "R054",
+  "booking_value": 32500
+},
+{
+  "_id": "B00075",
+  "guest_id": "G0075",
+  "room_id": "R075",
+  "booking_value": 32500
+},
+{
+  "_id": "B00078",
+  "guest_id": "G0078",
+  "room_id": "R078",
+  "booking_value": 32500
+},
+{
+  "_id": "B00086",
+  "guest_id": "G0086",
+  "room_id": "R006",
+  "booking_value": 32500
+},
+{
+  "_id": "B00116",
+  "guest_id": "G0116",
+  "room_id": "R036",
+  "booking_value": 32500
+},
+{
+  "_id": "B00163",
+  "guest_id": "G0163",
+  "room_id": "R003",
+  "booking_value": 32500
+},
+{
+  "_id": "B00199",
+  "guest_id": "G0199",
+  "room_id": "R039",
+  "booking_value": 32500
+}]

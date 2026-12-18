@@ -1,0 +1,10502 @@
+[
+  {
+    "_id": "P00001",
+    "booking_id": "B00001",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00002",
+    "booking_id": "B00002",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00003",
+    "booking_id": "B00003",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00004",
+    "booking_id": "B00004",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00005",
+    "booking_id": "B00005",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00006",
+    "booking_id": "B00006",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00007",
+    "booking_id": "B00007",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00008",
+    "booking_id": "B00008",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00009",
+    "booking_id": "B00009",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00010",
+    "booking_id": "B00010",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00011",
+    "booking_id": "B00011",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00012",
+    "booking_id": "B00012",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00013",
+    "booking_id": "B00013",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00014",
+    "booking_id": "B00014",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00015",
+    "booking_id": "B00015",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00016",
+    "booking_id": "B00016",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00017",
+    "booking_id": "B00017",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00018",
+    "booking_id": "B00018",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00019",
+    "booking_id": "B00019",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00020",
+    "booking_id": "B00020",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00021",
+    "booking_id": "B00021",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00022",
+    "booking_id": "B00022",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00023",
+    "booking_id": "B00023",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00024",
+    "booking_id": "B00024",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00025",
+    "booking_id": "B00025",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00026",
+    "booking_id": "B00026",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00027",
+    "booking_id": "B00027",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00028",
+    "booking_id": "B00028",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00029",
+    "booking_id": "B00029",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00030",
+    "booking_id": "B00030",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00031",
+    "booking_id": "B00031",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00032",
+    "booking_id": "B00032",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00033",
+    "booking_id": "B00033",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00034",
+    "booking_id": "B00034",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00035",
+    "booking_id": "B00035",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00036",
+    "booking_id": "B00036",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00037",
+    "booking_id": "B00037",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00038",
+    "booking_id": "B00038",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00039",
+    "booking_id": "B00039",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00040",
+    "booking_id": "B00040",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00041",
+    "booking_id": "B00041",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00042",
+    "booking_id": "B00042",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00043",
+    "booking_id": "B00043",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00044",
+    "booking_id": "B00044",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00045",
+    "booking_id": "B00045",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00046",
+    "booking_id": "B00046",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00047",
+    "booking_id": "B00047",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00048",
+    "booking_id": "B00048",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00049",
+    "booking_id": "B00049",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00050",
+    "booking_id": "B00050",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00051",
+    "booking_id": "B00051",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00052",
+    "booking_id": "B00052",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00053",
+    "booking_id": "B00053",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00054",
+    "booking_id": "B00054",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00055",
+    "booking_id": "B00055",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00056",
+    "booking_id": "B00056",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00057",
+    "booking_id": "B00057",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00058",
+    "booking_id": "B00058",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00059",
+    "booking_id": "B00059",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00060",
+    "booking_id": "B00060",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00061",
+    "booking_id": "B00061",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00062",
+    "booking_id": "B00062",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00063",
+    "booking_id": "B00063",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00064",
+    "booking_id": "B00064",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00065",
+    "booking_id": "B00065",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00066",
+    "booking_id": "B00066",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00067",
+    "booking_id": "B00067",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00068",
+    "booking_id": "B00068",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00069",
+    "booking_id": "B00069",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00070",
+    "booking_id": "B00070",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00071",
+    "booking_id": "B00071",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00072",
+    "booking_id": "B00072",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00073",
+    "booking_id": "B00073",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00074",
+    "booking_id": "B00074",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00075",
+    "booking_id": "B00075",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00076",
+    "booking_id": "B00076",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00077",
+    "booking_id": "B00077",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00078",
+    "booking_id": "B00078",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00079",
+    "booking_id": "B00079",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00080",
+    "booking_id": "B00080",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00081",
+    "booking_id": "B00081",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00082",
+    "booking_id": "B00082",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00083",
+    "booking_id": "B00083",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00084",
+    "booking_id": "B00084",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00085",
+    "booking_id": "B00085",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00086",
+    "booking_id": "B00086",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00087",
+    "booking_id": "B00087",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00088",
+    "booking_id": "B00088",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00089",
+    "booking_id": "B00089",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00090",
+    "booking_id": "B00090",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00091",
+    "booking_id": "B00091",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00092",
+    "booking_id": "B00092",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00093",
+    "booking_id": "B00093",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00094",
+    "booking_id": "B00094",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00095",
+    "booking_id": "B00095",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00096",
+    "booking_id": "B00096",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00097",
+    "booking_id": "B00097",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00098",
+    "booking_id": "B00098",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00099",
+    "booking_id": "B00099",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00100",
+    "booking_id": "B00100",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00101",
+    "booking_id": "B00101",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00102",
+    "booking_id": "B00102",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00103",
+    "booking_id": "B00103",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00104",
+    "booking_id": "B00104",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00105",
+    "booking_id": "B00105",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00106",
+    "booking_id": "B00106",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00107",
+    "booking_id": "B00107",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00108",
+    "booking_id": "B00108",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00109",
+    "booking_id": "B00109",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00110",
+    "booking_id": "B00110",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00111",
+    "booking_id": "B00111",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00112",
+    "booking_id": "B00112",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00113",
+    "booking_id": "B00113",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00114",
+    "booking_id": "B00114",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00115",
+    "booking_id": "B00115",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00116",
+    "booking_id": "B00116",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00117",
+    "booking_id": "B00117",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00118",
+    "booking_id": "B00118",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00119",
+    "booking_id": "B00119",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00120",
+    "booking_id": "B00120",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00121",
+    "booking_id": "B00121",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00122",
+    "booking_id": "B00122",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00123",
+    "booking_id": "B00123",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00124",
+    "booking_id": "B00124",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00125",
+    "booking_id": "B00125",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00126",
+    "booking_id": "B00126",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00127",
+    "booking_id": "B00127",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00128",
+    "booking_id": "B00128",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00129",
+    "booking_id": "B00129",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00130",
+    "booking_id": "B00130",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00131",
+    "booking_id": "B00131",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00132",
+    "booking_id": "B00132",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00133",
+    "booking_id": "B00133",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00134",
+    "booking_id": "B00134",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00135",
+    "booking_id": "B00135",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00136",
+    "booking_id": "B00136",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00137",
+    "booking_id": "B00137",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00138",
+    "booking_id": "B00138",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00139",
+    "booking_id": "B00139",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00140",
+    "booking_id": "B00140",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00141",
+    "booking_id": "B00141",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00142",
+    "booking_id": "B00142",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00143",
+    "booking_id": "B00143",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00144",
+    "booking_id": "B00144",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00145",
+    "booking_id": "B00145",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00146",
+    "booking_id": "B00146",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00147",
+    "booking_id": "B00147",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00148",
+    "booking_id": "B00148",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00149",
+    "booking_id": "B00149",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00150",
+    "booking_id": "B00150",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00151",
+    "booking_id": "B00151",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00152",
+    "booking_id": "B00152",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00153",
+    "booking_id": "B00153",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00154",
+    "booking_id": "B00154",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00155",
+    "booking_id": "B00155",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00156",
+    "booking_id": "B00156",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00157",
+    "booking_id": "B00157",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00158",
+    "booking_id": "B00158",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00159",
+    "booking_id": "B00159",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00160",
+    "booking_id": "B00160",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00161",
+    "booking_id": "B00161",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00162",
+    "booking_id": "B00162",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00163",
+    "booking_id": "B00163",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00164",
+    "booking_id": "B00164",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00165",
+    "booking_id": "B00165",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00166",
+    "booking_id": "B00166",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00167",
+    "booking_id": "B00167",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00168",
+    "booking_id": "B00168",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00169",
+    "booking_id": "B00169",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00170",
+    "booking_id": "B00170",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00171",
+    "booking_id": "B00171",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00172",
+    "booking_id": "B00172",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00173",
+    "booking_id": "B00173",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00174",
+    "booking_id": "B00174",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00175",
+    "booking_id": "B00175",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00176",
+    "booking_id": "B00176",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00177",
+    "booking_id": "B00177",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00178",
+    "booking_id": "B00178",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00179",
+    "booking_id": "B00179",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00180",
+    "booking_id": "B00180",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00181",
+    "booking_id": "B00181",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00182",
+    "booking_id": "B00182",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00183",
+    "booking_id": "B00183",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00184",
+    "booking_id": "B00184",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00185",
+    "booking_id": "B00185",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00186",
+    "booking_id": "B00186",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00187",
+    "booking_id": "B00187",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00188",
+    "booking_id": "B00188",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00189",
+    "booking_id": "B00189",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00190",
+    "booking_id": "B00190",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00191",
+    "booking_id": "B00191",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00192",
+    "booking_id": "B00192",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00193",
+    "booking_id": "B00193",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00194",
+    "booking_id": "B00194",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00195",
+    "booking_id": "B00195",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00196",
+    "booking_id": "B00196",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00197",
+    "booking_id": "B00197",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00198",
+    "booking_id": "B00198",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00199",
+    "booking_id": "B00199",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00200",
+    "booking_id": "B00200",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00201",
+    "booking_id": "B00201",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00202",
+    "booking_id": "B00202",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00203",
+    "booking_id": "B00203",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00204",
+    "booking_id": "B00204",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00205",
+    "booking_id": "B00205",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00206",
+    "booking_id": "B00206",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00207",
+    "booking_id": "B00207",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00208",
+    "booking_id": "B00208",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00209",
+    "booking_id": "B00209",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00210",
+    "booking_id": "B00210",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00211",
+    "booking_id": "B00211",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00212",
+    "booking_id": "B00212",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00213",
+    "booking_id": "B00213",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00214",
+    "booking_id": "B00214",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00215",
+    "booking_id": "B00215",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00216",
+    "booking_id": "B00216",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00217",
+    "booking_id": "B00217",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00218",
+    "booking_id": "B00218",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00219",
+    "booking_id": "B00219",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00220",
+    "booking_id": "B00220",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00221",
+    "booking_id": "B00221",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00222",
+    "booking_id": "B00222",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00223",
+    "booking_id": "B00223",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00224",
+    "booking_id": "B00224",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00225",
+    "booking_id": "B00225",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00226",
+    "booking_id": "B00226",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00227",
+    "booking_id": "B00227",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00228",
+    "booking_id": "B00228",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00229",
+    "booking_id": "B00229",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00230",
+    "booking_id": "B00230",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00231",
+    "booking_id": "B00231",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00232",
+    "booking_id": "B00232",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00233",
+    "booking_id": "B00233",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00234",
+    "booking_id": "B00234",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00235",
+    "booking_id": "B00235",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00236",
+    "booking_id": "B00236",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00237",
+    "booking_id": "B00237",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00238",
+    "booking_id": "B00238",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00239",
+    "booking_id": "B00239",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00240",
+    "booking_id": "B00240",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00241",
+    "booking_id": "B00241",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00242",
+    "booking_id": "B00242",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00243",
+    "booking_id": "B00243",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00244",
+    "booking_id": "B00244",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00245",
+    "booking_id": "B00245",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00246",
+    "booking_id": "B00246",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00247",
+    "booking_id": "B00247",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00248",
+    "booking_id": "B00248",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00249",
+    "booking_id": "B00249",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00250",
+    "booking_id": "B00250",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00251",
+    "booking_id": "B00251",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00252",
+    "booking_id": "B00252",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00253",
+    "booking_id": "B00253",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00254",
+    "booking_id": "B00254",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00255",
+    "booking_id": "B00255",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00256",
+    "booking_id": "B00256",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00257",
+    "booking_id": "B00257",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00258",
+    "booking_id": "B00258",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00259",
+    "booking_id": "B00259",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00260",
+    "booking_id": "B00260",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00261",
+    "booking_id": "B00261",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00262",
+    "booking_id": "B00262",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00263",
+    "booking_id": "B00263",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00264",
+    "booking_id": "B00264",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00265",
+    "booking_id": "B00265",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00266",
+    "booking_id": "B00266",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00267",
+    "booking_id": "B00267",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00268",
+    "booking_id": "B00268",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00269",
+    "booking_id": "B00269",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00270",
+    "booking_id": "B00270",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00271",
+    "booking_id": "B00271",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00272",
+    "booking_id": "B00272",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00273",
+    "booking_id": "B00273",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00274",
+    "booking_id": "B00274",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00275",
+    "booking_id": "B00275",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00276",
+    "booking_id": "B00276",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00277",
+    "booking_id": "B00277",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00278",
+    "booking_id": "B00278",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00279",
+    "booking_id": "B00279",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00280",
+    "booking_id": "B00280",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00281",
+    "booking_id": "B00281",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00282",
+    "booking_id": "B00282",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00283",
+    "booking_id": "B00283",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00284",
+    "booking_id": "B00284",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00285",
+    "booking_id": "B00285",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00286",
+    "booking_id": "B00286",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00287",
+    "booking_id": "B00287",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00288",
+    "booking_id": "B00288",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00289",
+    "booking_id": "B00289",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00290",
+    "booking_id": "B00290",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00291",
+    "booking_id": "B00291",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00292",
+    "booking_id": "B00292",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00293",
+    "booking_id": "B00293",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00294",
+    "booking_id": "B00294",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00295",
+    "booking_id": "B00295",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00296",
+    "booking_id": "B00296",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00297",
+    "booking_id": "B00297",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00298",
+    "booking_id": "B00298",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00299",
+    "booking_id": "B00299",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00300",
+    "booking_id": "B00300",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00301",
+    "booking_id": "B00301",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00302",
+    "booking_id": "B00302",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00303",
+    "booking_id": "B00303",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00304",
+    "booking_id": "B00304",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00305",
+    "booking_id": "B00305",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00306",
+    "booking_id": "B00306",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00307",
+    "booking_id": "B00307",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00308",
+    "booking_id": "B00308",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00309",
+    "booking_id": "B00309",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00310",
+    "booking_id": "B00310",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00311",
+    "booking_id": "B00311",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00312",
+    "booking_id": "B00312",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00313",
+    "booking_id": "B00313",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00314",
+    "booking_id": "B00314",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00315",
+    "booking_id": "B00315",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00316",
+    "booking_id": "B00316",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00317",
+    "booking_id": "B00317",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00318",
+    "booking_id": "B00318",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00319",
+    "booking_id": "B00319",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00320",
+    "booking_id": "B00320",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00321",
+    "booking_id": "B00321",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00322",
+    "booking_id": "B00322",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00323",
+    "booking_id": "B00323",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00324",
+    "booking_id": "B00324",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00325",
+    "booking_id": "B00325",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00326",
+    "booking_id": "B00326",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00327",
+    "booking_id": "B00327",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00328",
+    "booking_id": "B00328",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00329",
+    "booking_id": "B00329",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00330",
+    "booking_id": "B00330",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00331",
+    "booking_id": "B00331",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00332",
+    "booking_id": "B00332",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00333",
+    "booking_id": "B00333",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00334",
+    "booking_id": "B00334",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00335",
+    "booking_id": "B00335",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00336",
+    "booking_id": "B00336",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00337",
+    "booking_id": "B00337",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00338",
+    "booking_id": "B00338",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00339",
+    "booking_id": "B00339",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00340",
+    "booking_id": "B00340",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00341",
+    "booking_id": "B00341",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00342",
+    "booking_id": "B00342",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00343",
+    "booking_id": "B00343",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00344",
+    "booking_id": "B00344",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00345",
+    "booking_id": "B00345",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00346",
+    "booking_id": "B00346",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00347",
+    "booking_id": "B00347",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00348",
+    "booking_id": "B00348",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00349",
+    "booking_id": "B00349",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00350",
+    "booking_id": "B00350",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00351",
+    "booking_id": "B00351",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00352",
+    "booking_id": "B00352",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00353",
+    "booking_id": "B00353",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00354",
+    "booking_id": "B00354",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00355",
+    "booking_id": "B00355",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00356",
+    "booking_id": "B00356",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00357",
+    "booking_id": "B00357",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00358",
+    "booking_id": "B00358",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00359",
+    "booking_id": "B00359",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00360",
+    "booking_id": "B00360",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00361",
+    "booking_id": "B00361",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00362",
+    "booking_id": "B00362",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00363",
+    "booking_id": "B00363",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00364",
+    "booking_id": "B00364",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00365",
+    "booking_id": "B00365",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00366",
+    "booking_id": "B00366",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00367",
+    "booking_id": "B00367",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00368",
+    "booking_id": "B00368",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00369",
+    "booking_id": "B00369",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00370",
+    "booking_id": "B00370",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00371",
+    "booking_id": "B00371",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00372",
+    "booking_id": "B00372",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00373",
+    "booking_id": "B00373",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00374",
+    "booking_id": "B00374",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00375",
+    "booking_id": "B00375",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00376",
+    "booking_id": "B00376",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00377",
+    "booking_id": "B00377",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00378",
+    "booking_id": "B00378",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00379",
+    "booking_id": "B00379",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00380",
+    "booking_id": "B00380",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00381",
+    "booking_id": "B00381",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00382",
+    "booking_id": "B00382",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00383",
+    "booking_id": "B00383",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00384",
+    "booking_id": "B00384",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00385",
+    "booking_id": "B00385",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00386",
+    "booking_id": "B00386",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00387",
+    "booking_id": "B00387",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00388",
+    "booking_id": "B00388",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00389",
+    "booking_id": "B00389",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00390",
+    "booking_id": "B00390",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00391",
+    "booking_id": "B00391",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00392",
+    "booking_id": "B00392",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00393",
+    "booking_id": "B00393",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00394",
+    "booking_id": "B00394",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00395",
+    "booking_id": "B00395",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00396",
+    "booking_id": "B00396",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00397",
+    "booking_id": "B00397",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00398",
+    "booking_id": "B00398",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00399",
+    "booking_id": "B00399",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00400",
+    "booking_id": "B00400",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00401",
+    "booking_id": "B00401",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00402",
+    "booking_id": "B00402",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00403",
+    "booking_id": "B00403",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00404",
+    "booking_id": "B00404",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00405",
+    "booking_id": "B00405",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00406",
+    "booking_id": "B00406",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00407",
+    "booking_id": "B00407",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00408",
+    "booking_id": "B00408",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00409",
+    "booking_id": "B00409",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00410",
+    "booking_id": "B00410",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00411",
+    "booking_id": "B00411",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00412",
+    "booking_id": "B00412",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00413",
+    "booking_id": "B00413",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00414",
+    "booking_id": "B00414",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00415",
+    "booking_id": "B00415",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00416",
+    "booking_id": "B00416",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00417",
+    "booking_id": "B00417",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00418",
+    "booking_id": "B00418",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00419",
+    "booking_id": "B00419",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00420",
+    "booking_id": "B00420",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00421",
+    "booking_id": "B00421",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00422",
+    "booking_id": "B00422",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00423",
+    "booking_id": "B00423",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00424",
+    "booking_id": "B00424",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00425",
+    "booking_id": "B00425",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00426",
+    "booking_id": "B00426",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00427",
+    "booking_id": "B00427",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00428",
+    "booking_id": "B00428",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00429",
+    "booking_id": "B00429",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00430",
+    "booking_id": "B00430",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00431",
+    "booking_id": "B00431",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00432",
+    "booking_id": "B00432",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00433",
+    "booking_id": "B00433",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00434",
+    "booking_id": "B00434",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00435",
+    "booking_id": "B00435",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00436",
+    "booking_id": "B00436",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00437",
+    "booking_id": "B00437",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00438",
+    "booking_id": "B00438",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00439",
+    "booking_id": "B00439",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00440",
+    "booking_id": "B00440",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00441",
+    "booking_id": "B00441",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00442",
+    "booking_id": "B00442",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00443",
+    "booking_id": "B00443",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00444",
+    "booking_id": "B00444",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00445",
+    "booking_id": "B00445",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00446",
+    "booking_id": "B00446",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00447",
+    "booking_id": "B00447",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00448",
+    "booking_id": "B00448",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00449",
+    "booking_id": "B00449",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00450",
+    "booking_id": "B00450",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00451",
+    "booking_id": "B00451",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00452",
+    "booking_id": "B00452",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00453",
+    "booking_id": "B00453",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00454",
+    "booking_id": "B00454",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00455",
+    "booking_id": "B00455",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00456",
+    "booking_id": "B00456",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00457",
+    "booking_id": "B00457",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00458",
+    "booking_id": "B00458",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00459",
+    "booking_id": "B00459",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00460",
+    "booking_id": "B00460",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00461",
+    "booking_id": "B00461",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00462",
+    "booking_id": "B00462",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00463",
+    "booking_id": "B00463",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00464",
+    "booking_id": "B00464",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00465",
+    "booking_id": "B00465",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00466",
+    "booking_id": "B00466",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00467",
+    "booking_id": "B00467",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00468",
+    "booking_id": "B00468",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00469",
+    "booking_id": "B00469",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00470",
+    "booking_id": "B00470",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00471",
+    "booking_id": "B00471",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00472",
+    "booking_id": "B00472",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00473",
+    "booking_id": "B00473",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00474",
+    "booking_id": "B00474",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00475",
+    "booking_id": "B00475",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00476",
+    "booking_id": "B00476",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00477",
+    "booking_id": "B00477",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00478",
+    "booking_id": "B00478",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00479",
+    "booking_id": "B00479",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00480",
+    "booking_id": "B00480",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00481",
+    "booking_id": "B00481",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00482",
+    "booking_id": "B00482",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00483",
+    "booking_id": "B00483",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00484",
+    "booking_id": "B00484",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00485",
+    "booking_id": "B00485",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00486",
+    "booking_id": "B00486",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00487",
+    "booking_id": "B00487",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00488",
+    "booking_id": "B00488",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00489",
+    "booking_id": "B00489",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00490",
+    "booking_id": "B00490",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00491",
+    "booking_id": "B00491",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00492",
+    "booking_id": "B00492",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00493",
+    "booking_id": "B00493",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00494",
+    "booking_id": "B00494",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00495",
+    "booking_id": "B00495",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00496",
+    "booking_id": "B00496",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00497",
+    "booking_id": "B00497",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00498",
+    "booking_id": "B00498",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00499",
+    "booking_id": "B00499",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00500",
+    "booking_id": "B00500",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00501",
+    "booking_id": "B00501",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00502",
+    "booking_id": "B00502",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00503",
+    "booking_id": "B00503",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00504",
+    "booking_id": "B00504",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00505",
+    "booking_id": "B00505",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00506",
+    "booking_id": "B00506",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00507",
+    "booking_id": "B00507",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00508",
+    "booking_id": "B00508",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00509",
+    "booking_id": "B00509",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00510",
+    "booking_id": "B00510",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00511",
+    "booking_id": "B00511",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00512",
+    "booking_id": "B00512",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00513",
+    "booking_id": "B00513",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00514",
+    "booking_id": "B00514",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00515",
+    "booking_id": "B00515",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00516",
+    "booking_id": "B00516",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00517",
+    "booking_id": "B00517",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00518",
+    "booking_id": "B00518",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00519",
+    "booking_id": "B00519",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00520",
+    "booking_id": "B00520",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00521",
+    "booking_id": "B00521",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00522",
+    "booking_id": "B00522",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00523",
+    "booking_id": "B00523",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00524",
+    "booking_id": "B00524",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00525",
+    "booking_id": "B00525",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00526",
+    "booking_id": "B00526",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00527",
+    "booking_id": "B00527",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00528",
+    "booking_id": "B00528",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00529",
+    "booking_id": "B00529",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00530",
+    "booking_id": "B00530",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00531",
+    "booking_id": "B00531",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00532",
+    "booking_id": "B00532",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00533",
+    "booking_id": "B00533",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00534",
+    "booking_id": "B00534",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00535",
+    "booking_id": "B00535",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00536",
+    "booking_id": "B00536",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00537",
+    "booking_id": "B00537",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00538",
+    "booking_id": "B00538",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00539",
+    "booking_id": "B00539",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00540",
+    "booking_id": "B00540",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00541",
+    "booking_id": "B00541",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00542",
+    "booking_id": "B00542",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00543",
+    "booking_id": "B00543",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00544",
+    "booking_id": "B00544",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00545",
+    "booking_id": "B00545",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00546",
+    "booking_id": "B00546",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00547",
+    "booking_id": "B00547",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00548",
+    "booking_id": "B00548",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00549",
+    "booking_id": "B00549",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00550",
+    "booking_id": "B00550",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00551",
+    "booking_id": "B00551",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00552",
+    "booking_id": "B00552",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00553",
+    "booking_id": "B00553",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00554",
+    "booking_id": "B00554",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00555",
+    "booking_id": "B00555",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00556",
+    "booking_id": "B00556",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00557",
+    "booking_id": "B00557",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00558",
+    "booking_id": "B00558",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00559",
+    "booking_id": "B00559",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00560",
+    "booking_id": "B00560",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00561",
+    "booking_id": "B00561",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00562",
+    "booking_id": "B00562",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00563",
+    "booking_id": "B00563",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00564",
+    "booking_id": "B00564",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00565",
+    "booking_id": "B00565",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00566",
+    "booking_id": "B00566",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00567",
+    "booking_id": "B00567",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00568",
+    "booking_id": "B00568",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00569",
+    "booking_id": "B00569",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00570",
+    "booking_id": "B00570",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00571",
+    "booking_id": "B00571",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00572",
+    "booking_id": "B00572",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00573",
+    "booking_id": "B00573",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00574",
+    "booking_id": "B00574",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00575",
+    "booking_id": "B00575",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00576",
+    "booking_id": "B00576",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00577",
+    "booking_id": "B00577",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00578",
+    "booking_id": "B00578",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00579",
+    "booking_id": "B00579",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00580",
+    "booking_id": "B00580",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00581",
+    "booking_id": "B00581",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00582",
+    "booking_id": "B00582",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00583",
+    "booking_id": "B00583",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00584",
+    "booking_id": "B00584",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00585",
+    "booking_id": "B00585",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00586",
+    "booking_id": "B00586",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00587",
+    "booking_id": "B00587",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00588",
+    "booking_id": "B00588",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00589",
+    "booking_id": "B00589",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00590",
+    "booking_id": "B00590",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00591",
+    "booking_id": "B00591",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00592",
+    "booking_id": "B00592",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00593",
+    "booking_id": "B00593",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00594",
+    "booking_id": "B00594",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00595",
+    "booking_id": "B00595",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00596",
+    "booking_id": "B00596",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00597",
+    "booking_id": "B00597",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00598",
+    "booking_id": "B00598",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00599",
+    "booking_id": "B00599",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00600",
+    "booking_id": "B00600",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00601",
+    "booking_id": "B00601",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00602",
+    "booking_id": "B00602",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00603",
+    "booking_id": "B00603",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00604",
+    "booking_id": "B00604",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00605",
+    "booking_id": "B00605",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00606",
+    "booking_id": "B00606",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00607",
+    "booking_id": "B00607",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00608",
+    "booking_id": "B00608",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00609",
+    "booking_id": "B00609",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00610",
+    "booking_id": "B00610",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00611",
+    "booking_id": "B00611",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00612",
+    "booking_id": "B00612",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00613",
+    "booking_id": "B00613",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00614",
+    "booking_id": "B00614",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00615",
+    "booking_id": "B00615",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00616",
+    "booking_id": "B00616",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00617",
+    "booking_id": "B00617",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00618",
+    "booking_id": "B00618",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00619",
+    "booking_id": "B00619",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00620",
+    "booking_id": "B00620",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00621",
+    "booking_id": "B00621",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00622",
+    "booking_id": "B00622",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00623",
+    "booking_id": "B00623",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00624",
+    "booking_id": "B00624",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00625",
+    "booking_id": "B00625",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00626",
+    "booking_id": "B00626",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00627",
+    "booking_id": "B00627",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00628",
+    "booking_id": "B00628",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00629",
+    "booking_id": "B00629",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00630",
+    "booking_id": "B00630",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00631",
+    "booking_id": "B00631",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00632",
+    "booking_id": "B00632",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00633",
+    "booking_id": "B00633",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00634",
+    "booking_id": "B00634",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00635",
+    "booking_id": "B00635",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00636",
+    "booking_id": "B00636",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00637",
+    "booking_id": "B00637",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00638",
+    "booking_id": "B00638",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00639",
+    "booking_id": "B00639",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00640",
+    "booking_id": "B00640",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00641",
+    "booking_id": "B00641",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00642",
+    "booking_id": "B00642",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00643",
+    "booking_id": "B00643",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00644",
+    "booking_id": "B00644",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00645",
+    "booking_id": "B00645",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00646",
+    "booking_id": "B00646",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00647",
+    "booking_id": "B00647",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00648",
+    "booking_id": "B00648",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00649",
+    "booking_id": "B00649",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00650",
+    "booking_id": "B00650",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00651",
+    "booking_id": "B00651",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00652",
+    "booking_id": "B00652",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00653",
+    "booking_id": "B00653",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00654",
+    "booking_id": "B00654",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00655",
+    "booking_id": "B00655",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00656",
+    "booking_id": "B00656",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00657",
+    "booking_id": "B00657",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00658",
+    "booking_id": "B00658",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00659",
+    "booking_id": "B00659",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00660",
+    "booking_id": "B00660",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00661",
+    "booking_id": "B00661",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00662",
+    "booking_id": "B00662",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00663",
+    "booking_id": "B00663",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00664",
+    "booking_id": "B00664",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00665",
+    "booking_id": "B00665",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00666",
+    "booking_id": "B00666",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00667",
+    "booking_id": "B00667",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00668",
+    "booking_id": "B00668",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00669",
+    "booking_id": "B00669",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00670",
+    "booking_id": "B00670",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00671",
+    "booking_id": "B00671",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00672",
+    "booking_id": "B00672",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00673",
+    "booking_id": "B00673",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00674",
+    "booking_id": "B00674",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00675",
+    "booking_id": "B00675",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00676",
+    "booking_id": "B00676",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00677",
+    "booking_id": "B00677",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00678",
+    "booking_id": "B00678",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00679",
+    "booking_id": "B00679",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00680",
+    "booking_id": "B00680",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00681",
+    "booking_id": "B00681",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00682",
+    "booking_id": "B00682",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00683",
+    "booking_id": "B00683",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00684",
+    "booking_id": "B00684",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00685",
+    "booking_id": "B00685",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00686",
+    "booking_id": "B00686",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00687",
+    "booking_id": "B00687",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00688",
+    "booking_id": "B00688",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00689",
+    "booking_id": "B00689",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00690",
+    "booking_id": "B00690",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00691",
+    "booking_id": "B00691",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00692",
+    "booking_id": "B00692",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00693",
+    "booking_id": "B00693",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00694",
+    "booking_id": "B00694",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00695",
+    "booking_id": "B00695",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00696",
+    "booking_id": "B00696",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00697",
+    "booking_id": "B00697",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00698",
+    "booking_id": "B00698",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00699",
+    "booking_id": "B00699",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00700",
+    "booking_id": "B00700",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00701",
+    "booking_id": "B00701",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00702",
+    "booking_id": "B00702",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00703",
+    "booking_id": "B00703",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00704",
+    "booking_id": "B00704",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00705",
+    "booking_id": "B00705",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00706",
+    "booking_id": "B00706",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00707",
+    "booking_id": "B00707",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00708",
+    "booking_id": "B00708",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00709",
+    "booking_id": "B00709",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00710",
+    "booking_id": "B00710",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00711",
+    "booking_id": "B00711",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00712",
+    "booking_id": "B00712",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00713",
+    "booking_id": "B00713",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00714",
+    "booking_id": "B00714",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00715",
+    "booking_id": "B00715",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00716",
+    "booking_id": "B00716",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00717",
+    "booking_id": "B00717",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00718",
+    "booking_id": "B00718",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00719",
+    "booking_id": "B00719",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00720",
+    "booking_id": "B00720",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00721",
+    "booking_id": "B00721",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00722",
+    "booking_id": "B00722",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00723",
+    "booking_id": "B00723",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00724",
+    "booking_id": "B00724",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00725",
+    "booking_id": "B00725",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00726",
+    "booking_id": "B00726",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00727",
+    "booking_id": "B00727",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00728",
+    "booking_id": "B00728",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00729",
+    "booking_id": "B00729",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00730",
+    "booking_id": "B00730",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00731",
+    "booking_id": "B00731",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00732",
+    "booking_id": "B00732",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00733",
+    "booking_id": "B00733",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00734",
+    "booking_id": "B00734",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00735",
+    "booking_id": "B00735",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00736",
+    "booking_id": "B00736",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00737",
+    "booking_id": "B00737",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00738",
+    "booking_id": "B00738",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00739",
+    "booking_id": "B00739",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00740",
+    "booking_id": "B00740",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00741",
+    "booking_id": "B00741",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00742",
+    "booking_id": "B00742",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00743",
+    "booking_id": "B00743",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00744",
+    "booking_id": "B00744",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00745",
+    "booking_id": "B00745",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00746",
+    "booking_id": "B00746",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00747",
+    "booking_id": "B00747",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00748",
+    "booking_id": "B00748",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00749",
+    "booking_id": "B00749",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00750",
+    "booking_id": "B00750",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00751",
+    "booking_id": "B00751",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00752",
+    "booking_id": "B00752",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00753",
+    "booking_id": "B00753",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00754",
+    "booking_id": "B00754",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00755",
+    "booking_id": "B00755",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00756",
+    "booking_id": "B00756",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00757",
+    "booking_id": "B00757",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00758",
+    "booking_id": "B00758",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00759",
+    "booking_id": "B00759",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00760",
+    "booking_id": "B00760",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00761",
+    "booking_id": "B00761",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00762",
+    "booking_id": "B00762",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00763",
+    "booking_id": "B00763",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00764",
+    "booking_id": "B00764",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00765",
+    "booking_id": "B00765",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00766",
+    "booking_id": "B00766",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00767",
+    "booking_id": "B00767",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00768",
+    "booking_id": "B00768",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00769",
+    "booking_id": "B00769",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00770",
+    "booking_id": "B00770",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00771",
+    "booking_id": "B00771",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00772",
+    "booking_id": "B00772",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00773",
+    "booking_id": "B00773",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00774",
+    "booking_id": "B00774",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00775",
+    "booking_id": "B00775",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00776",
+    "booking_id": "B00776",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00777",
+    "booking_id": "B00777",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00778",
+    "booking_id": "B00778",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00779",
+    "booking_id": "B00779",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00780",
+    "booking_id": "B00780",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00781",
+    "booking_id": "B00781",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00782",
+    "booking_id": "B00782",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00783",
+    "booking_id": "B00783",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00784",
+    "booking_id": "B00784",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00785",
+    "booking_id": "B00785",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00786",
+    "booking_id": "B00786",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00787",
+    "booking_id": "B00787",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00788",
+    "booking_id": "B00788",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00789",
+    "booking_id": "B00789",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00790",
+    "booking_id": "B00790",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00791",
+    "booking_id": "B00791",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00792",
+    "booking_id": "B00792",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00793",
+    "booking_id": "B00793",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00794",
+    "booking_id": "B00794",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00795",
+    "booking_id": "B00795",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00796",
+    "booking_id": "B00796",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00797",
+    "booking_id": "B00797",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00798",
+    "booking_id": "B00798",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00799",
+    "booking_id": "B00799",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00800",
+    "booking_id": "B00800",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00801",
+    "booking_id": "B00801",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00802",
+    "booking_id": "B00802",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00803",
+    "booking_id": "B00803",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00804",
+    "booking_id": "B00804",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00805",
+    "booking_id": "B00805",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00806",
+    "booking_id": "B00806",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00807",
+    "booking_id": "B00807",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00808",
+    "booking_id": "B00808",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00809",
+    "booking_id": "B00809",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00810",
+    "booking_id": "B00810",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00811",
+    "booking_id": "B00811",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00812",
+    "booking_id": "B00812",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00813",
+    "booking_id": "B00813",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00814",
+    "booking_id": "B00814",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00815",
+    "booking_id": "B00815",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00816",
+    "booking_id": "B00816",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00817",
+    "booking_id": "B00817",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00818",
+    "booking_id": "B00818",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00819",
+    "booking_id": "B00819",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00820",
+    "booking_id": "B00820",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00821",
+    "booking_id": "B00821",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00822",
+    "booking_id": "B00822",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00823",
+    "booking_id": "B00823",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00824",
+    "booking_id": "B00824",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00825",
+    "booking_id": "B00825",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00826",
+    "booking_id": "B00826",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00827",
+    "booking_id": "B00827",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00828",
+    "booking_id": "B00828",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00829",
+    "booking_id": "B00829",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00830",
+    "booking_id": "B00830",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00831",
+    "booking_id": "B00831",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00832",
+    "booking_id": "B00832",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00833",
+    "booking_id": "B00833",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00834",
+    "booking_id": "B00834",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00835",
+    "booking_id": "B00835",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00836",
+    "booking_id": "B00836",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00837",
+    "booking_id": "B00837",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00838",
+    "booking_id": "B00838",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00839",
+    "booking_id": "B00839",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00840",
+    "booking_id": "B00840",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00841",
+    "booking_id": "B00841",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00842",
+    "booking_id": "B00842",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00843",
+    "booking_id": "B00843",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00844",
+    "booking_id": "B00844",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00845",
+    "booking_id": "B00845",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00846",
+    "booking_id": "B00846",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00847",
+    "booking_id": "B00847",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00848",
+    "booking_id": "B00848",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00849",
+    "booking_id": "B00849",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00850",
+    "booking_id": "B00850",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00851",
+    "booking_id": "B00851",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00852",
+    "booking_id": "B00852",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00853",
+    "booking_id": "B00853",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00854",
+    "booking_id": "B00854",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00855",
+    "booking_id": "B00855",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00856",
+    "booking_id": "B00856",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00857",
+    "booking_id": "B00857",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00858",
+    "booking_id": "B00858",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00859",
+    "booking_id": "B00859",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00860",
+    "booking_id": "B00860",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00861",
+    "booking_id": "B00861",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00862",
+    "booking_id": "B00862",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00863",
+    "booking_id": "B00863",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00864",
+    "booking_id": "B00864",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00865",
+    "booking_id": "B00865",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00866",
+    "booking_id": "B00866",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00867",
+    "booking_id": "B00867",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00868",
+    "booking_id": "B00868",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00869",
+    "booking_id": "B00869",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00870",
+    "booking_id": "B00870",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00871",
+    "booking_id": "B00871",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00872",
+    "booking_id": "B00872",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00873",
+    "booking_id": "B00873",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00874",
+    "booking_id": "B00874",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00875",
+    "booking_id": "B00875",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00876",
+    "booking_id": "B00876",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00877",
+    "booking_id": "B00877",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00878",
+    "booking_id": "B00878",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00879",
+    "booking_id": "B00879",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00880",
+    "booking_id": "B00880",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00881",
+    "booking_id": "B00881",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00882",
+    "booking_id": "B00882",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00883",
+    "booking_id": "B00883",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00884",
+    "booking_id": "B00884",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00885",
+    "booking_id": "B00885",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00886",
+    "booking_id": "B00886",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00887",
+    "booking_id": "B00887",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00888",
+    "booking_id": "B00888",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00889",
+    "booking_id": "B00889",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00890",
+    "booking_id": "B00890",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00891",
+    "booking_id": "B00891",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00892",
+    "booking_id": "B00892",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00893",
+    "booking_id": "B00893",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00894",
+    "booking_id": "B00894",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00895",
+    "booking_id": "B00895",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00896",
+    "booking_id": "B00896",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00897",
+    "booking_id": "B00897",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00898",
+    "booking_id": "B00898",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00899",
+    "booking_id": "B00899",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00900",
+    "booking_id": "B00900",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00901",
+    "booking_id": "B00901",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00902",
+    "booking_id": "B00902",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00903",
+    "booking_id": "B00903",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00904",
+    "booking_id": "B00904",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00905",
+    "booking_id": "B00905",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00906",
+    "booking_id": "B00906",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00907",
+    "booking_id": "B00907",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00908",
+    "booking_id": "B00908",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00909",
+    "booking_id": "B00909",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00910",
+    "booking_id": "B00910",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00911",
+    "booking_id": "B00911",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00912",
+    "booking_id": "B00912",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00913",
+    "booking_id": "B00913",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00914",
+    "booking_id": "B00914",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00915",
+    "booking_id": "B00915",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00916",
+    "booking_id": "B00916",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00917",
+    "booking_id": "B00917",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00918",
+    "booking_id": "B00918",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00919",
+    "booking_id": "B00919",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00920",
+    "booking_id": "B00920",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00921",
+    "booking_id": "B00921",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00922",
+    "booking_id": "B00922",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00923",
+    "booking_id": "B00923",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00924",
+    "booking_id": "B00924",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00925",
+    "booking_id": "B00925",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00926",
+    "booking_id": "B00926",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00927",
+    "booking_id": "B00927",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00928",
+    "booking_id": "B00928",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00929",
+    "booking_id": "B00929",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00930",
+    "booking_id": "B00930",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00931",
+    "booking_id": "B00931",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00932",
+    "booking_id": "B00932",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00933",
+    "booking_id": "B00933",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00934",
+    "booking_id": "B00934",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00935",
+    "booking_id": "B00935",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00936",
+    "booking_id": "B00936",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00937",
+    "booking_id": "B00937",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00938",
+    "booking_id": "B00938",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00939",
+    "booking_id": "B00939",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00940",
+    "booking_id": "B00940",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P00941",
+    "booking_id": "B00941",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00942",
+    "booking_id": "B00942",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00943",
+    "booking_id": "B00943",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00944",
+    "booking_id": "B00944",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00945",
+    "booking_id": "B00945",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00946",
+    "booking_id": "B00946",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00947",
+    "booking_id": "B00947",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00948",
+    "booking_id": "B00948",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00949",
+    "booking_id": "B00949",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00950",
+    "booking_id": "B00950",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00951",
+    "booking_id": "B00951",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00952",
+    "booking_id": "B00952",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00953",
+    "booking_id": "B00953",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00954",
+    "booking_id": "B00954",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00955",
+    "booking_id": "B00955",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00956",
+    "booking_id": "B00956",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00957",
+    "booking_id": "B00957",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00958",
+    "booking_id": "B00958",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00959",
+    "booking_id": "B00959",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00960",
+    "booking_id": "B00960",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00961",
+    "booking_id": "B00961",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00962",
+    "booking_id": "B00962",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00963",
+    "booking_id": "B00963",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00964",
+    "booking_id": "B00964",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00965",
+    "booking_id": "B00965",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00966",
+    "booking_id": "B00966",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00967",
+    "booking_id": "B00967",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00968",
+    "booking_id": "B00968",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00969",
+    "booking_id": "B00969",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00970",
+    "booking_id": "B00970",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00971",
+    "booking_id": "B00971",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00972",
+    "booking_id": "B00972",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00973",
+    "booking_id": "B00973",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00974",
+    "booking_id": "B00974",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00975",
+    "booking_id": "B00975",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00976",
+    "booking_id": "B00976",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00977",
+    "booking_id": "B00977",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00978",
+    "booking_id": "B00978",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00979",
+    "booking_id": "B00979",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00980",
+    "booking_id": "B00980",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00981",
+    "booking_id": "B00981",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00982",
+    "booking_id": "B00982",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00983",
+    "booking_id": "B00983",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00984",
+    "booking_id": "B00984",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00985",
+    "booking_id": "B00985",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00986",
+    "booking_id": "B00986",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00987",
+    "booking_id": "B00987",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00988",
+    "booking_id": "B00988",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00989",
+    "booking_id": "B00989",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00990",
+    "booking_id": "B00990",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00991",
+    "booking_id": "B00991",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00992",
+    "booking_id": "B00992",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00993",
+    "booking_id": "B00993",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00994",
+    "booking_id": "B00994",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P00995",
+    "booking_id": "B00995",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00996",
+    "booking_id": "B00996",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P00997",
+    "booking_id": "B00997",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00998",
+    "booking_id": "B00998",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P00999",
+    "booking_id": "B00999",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01000",
+    "booking_id": "B01000",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01001",
+    "booking_id": "B01001",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01002",
+    "booking_id": "B01002",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01003",
+    "booking_id": "B01003",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01004",
+    "booking_id": "B01004",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01005",
+    "booking_id": "B01005",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01006",
+    "booking_id": "B01006",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01007",
+    "booking_id": "B01007",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01008",
+    "booking_id": "B01008",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01009",
+    "booking_id": "B01009",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01010",
+    "booking_id": "B01010",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01011",
+    "booking_id": "B01011",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01012",
+    "booking_id": "B01012",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01013",
+    "booking_id": "B01013",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01014",
+    "booking_id": "B01014",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01015",
+    "booking_id": "B01015",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01016",
+    "booking_id": "B01016",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01017",
+    "booking_id": "B01017",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01018",
+    "booking_id": "B01018",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01019",
+    "booking_id": "B01019",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01020",
+    "booking_id": "B01020",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01021",
+    "booking_id": "B01021",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01022",
+    "booking_id": "B01022",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01023",
+    "booking_id": "B01023",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01024",
+    "booking_id": "B01024",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01025",
+    "booking_id": "B01025",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01026",
+    "booking_id": "B01026",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01027",
+    "booking_id": "B01027",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01028",
+    "booking_id": "B01028",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01029",
+    "booking_id": "B01029",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01030",
+    "booking_id": "B01030",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01031",
+    "booking_id": "B01031",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01032",
+    "booking_id": "B01032",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01033",
+    "booking_id": "B01033",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01034",
+    "booking_id": "B01034",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01035",
+    "booking_id": "B01035",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01036",
+    "booking_id": "B01036",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01037",
+    "booking_id": "B01037",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01038",
+    "booking_id": "B01038",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01039",
+    "booking_id": "B01039",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01040",
+    "booking_id": "B01040",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01041",
+    "booking_id": "B01041",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01042",
+    "booking_id": "B01042",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01043",
+    "booking_id": "B01043",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01044",
+    "booking_id": "B01044",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01045",
+    "booking_id": "B01045",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01046",
+    "booking_id": "B01046",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01047",
+    "booking_id": "B01047",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01048",
+    "booking_id": "B01048",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01049",
+    "booking_id": "B01049",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01050",
+    "booking_id": "B01050",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01051",
+    "booking_id": "B01051",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01052",
+    "booking_id": "B01052",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01053",
+    "booking_id": "B01053",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01054",
+    "booking_id": "B01054",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01055",
+    "booking_id": "B01055",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01056",
+    "booking_id": "B01056",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01057",
+    "booking_id": "B01057",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01058",
+    "booking_id": "B01058",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01059",
+    "booking_id": "B01059",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01060",
+    "booking_id": "B01060",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01061",
+    "booking_id": "B01061",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01062",
+    "booking_id": "B01062",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01063",
+    "booking_id": "B01063",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01064",
+    "booking_id": "B01064",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01065",
+    "booking_id": "B01065",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01066",
+    "booking_id": "B01066",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01067",
+    "booking_id": "B01067",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01068",
+    "booking_id": "B01068",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01069",
+    "booking_id": "B01069",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01070",
+    "booking_id": "B01070",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01071",
+    "booking_id": "B01071",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01072",
+    "booking_id": "B01072",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01073",
+    "booking_id": "B01073",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01074",
+    "booking_id": "B01074",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01075",
+    "booking_id": "B01075",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01076",
+    "booking_id": "B01076",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01077",
+    "booking_id": "B01077",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01078",
+    "booking_id": "B01078",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01079",
+    "booking_id": "B01079",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01080",
+    "booking_id": "B01080",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01081",
+    "booking_id": "B01081",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01082",
+    "booking_id": "B01082",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01083",
+    "booking_id": "B01083",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01084",
+    "booking_id": "B01084",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01085",
+    "booking_id": "B01085",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01086",
+    "booking_id": "B01086",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01087",
+    "booking_id": "B01087",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01088",
+    "booking_id": "B01088",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01089",
+    "booking_id": "B01089",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01090",
+    "booking_id": "B01090",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01091",
+    "booking_id": "B01091",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01092",
+    "booking_id": "B01092",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01093",
+    "booking_id": "B01093",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01094",
+    "booking_id": "B01094",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01095",
+    "booking_id": "B01095",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01096",
+    "booking_id": "B01096",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01097",
+    "booking_id": "B01097",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01098",
+    "booking_id": "B01098",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01099",
+    "booking_id": "B01099",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01100",
+    "booking_id": "B01100",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01101",
+    "booking_id": "B01101",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01102",
+    "booking_id": "B01102",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01103",
+    "booking_id": "B01103",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01104",
+    "booking_id": "B01104",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01105",
+    "booking_id": "B01105",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01106",
+    "booking_id": "B01106",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01107",
+    "booking_id": "B01107",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01108",
+    "booking_id": "B01108",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01109",
+    "booking_id": "B01109",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01110",
+    "booking_id": "B01110",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01111",
+    "booking_id": "B01111",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01112",
+    "booking_id": "B01112",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01113",
+    "booking_id": "B01113",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01114",
+    "booking_id": "B01114",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01115",
+    "booking_id": "B01115",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01116",
+    "booking_id": "B01116",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01117",
+    "booking_id": "B01117",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01118",
+    "booking_id": "B01118",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01119",
+    "booking_id": "B01119",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01120",
+    "booking_id": "B01120",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01121",
+    "booking_id": "B01121",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01122",
+    "booking_id": "B01122",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01123",
+    "booking_id": "B01123",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01124",
+    "booking_id": "B01124",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01125",
+    "booking_id": "B01125",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01126",
+    "booking_id": "B01126",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01127",
+    "booking_id": "B01127",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01128",
+    "booking_id": "B01128",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01129",
+    "booking_id": "B01129",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01130",
+    "booking_id": "B01130",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01131",
+    "booking_id": "B01131",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01132",
+    "booking_id": "B01132",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01133",
+    "booking_id": "B01133",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01134",
+    "booking_id": "B01134",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01135",
+    "booking_id": "B01135",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01136",
+    "booking_id": "B01136",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01137",
+    "booking_id": "B01137",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01138",
+    "booking_id": "B01138",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01139",
+    "booking_id": "B01139",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01140",
+    "booking_id": "B01140",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01141",
+    "booking_id": "B01141",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01142",
+    "booking_id": "B01142",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01143",
+    "booking_id": "B01143",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01144",
+    "booking_id": "B01144",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01145",
+    "booking_id": "B01145",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01146",
+    "booking_id": "B01146",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01147",
+    "booking_id": "B01147",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01148",
+    "booking_id": "B01148",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01149",
+    "booking_id": "B01149",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01150",
+    "booking_id": "B01150",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01151",
+    "booking_id": "B01151",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01152",
+    "booking_id": "B01152",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01153",
+    "booking_id": "B01153",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01154",
+    "booking_id": "B01154",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01155",
+    "booking_id": "B01155",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01156",
+    "booking_id": "B01156",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01157",
+    "booking_id": "B01157",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01158",
+    "booking_id": "B01158",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01159",
+    "booking_id": "B01159",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01160",
+    "booking_id": "B01160",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01161",
+    "booking_id": "B01161",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01162",
+    "booking_id": "B01162",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01163",
+    "booking_id": "B01163",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01164",
+    "booking_id": "B01164",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01165",
+    "booking_id": "B01165",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01166",
+    "booking_id": "B01166",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01167",
+    "booking_id": "B01167",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01168",
+    "booking_id": "B01168",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01169",
+    "booking_id": "B01169",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01170",
+    "booking_id": "B01170",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01171",
+    "booking_id": "B01171",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01172",
+    "booking_id": "B01172",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01173",
+    "booking_id": "B01173",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01174",
+    "booking_id": "B01174",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01175",
+    "booking_id": "B01175",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01176",
+    "booking_id": "B01176",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01177",
+    "booking_id": "B01177",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01178",
+    "booking_id": "B01178",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01179",
+    "booking_id": "B01179",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01180",
+    "booking_id": "B01180",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01181",
+    "booking_id": "B01181",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01182",
+    "booking_id": "B01182",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01183",
+    "booking_id": "B01183",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01184",
+    "booking_id": "B01184",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01185",
+    "booking_id": "B01185",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01186",
+    "booking_id": "B01186",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01187",
+    "booking_id": "B01187",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01188",
+    "booking_id": "B01188",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01189",
+    "booking_id": "B01189",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01190",
+    "booking_id": "B01190",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01191",
+    "booking_id": "B01191",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01192",
+    "booking_id": "B01192",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01193",
+    "booking_id": "B01193",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01194",
+    "booking_id": "B01194",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01195",
+    "booking_id": "B01195",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01196",
+    "booking_id": "B01196",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01197",
+    "booking_id": "B01197",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01198",
+    "booking_id": "B01198",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01199",
+    "booking_id": "B01199",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01200",
+    "booking_id": "B01200",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01201",
+    "booking_id": "B01201",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01202",
+    "booking_id": "B01202",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01203",
+    "booking_id": "B01203",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01204",
+    "booking_id": "B01204",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01205",
+    "booking_id": "B01205",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01206",
+    "booking_id": "B01206",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01207",
+    "booking_id": "B01207",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01208",
+    "booking_id": "B01208",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01209",
+    "booking_id": "B01209",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01210",
+    "booking_id": "B01210",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01211",
+    "booking_id": "B01211",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01212",
+    "booking_id": "B01212",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01213",
+    "booking_id": "B01213",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01214",
+    "booking_id": "B01214",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01215",
+    "booking_id": "B01215",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01216",
+    "booking_id": "B01216",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01217",
+    "booking_id": "B01217",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01218",
+    "booking_id": "B01218",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01219",
+    "booking_id": "B01219",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01220",
+    "booking_id": "B01220",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01221",
+    "booking_id": "B01221",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01222",
+    "booking_id": "B01222",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01223",
+    "booking_id": "B01223",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01224",
+    "booking_id": "B01224",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01225",
+    "booking_id": "B01225",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01226",
+    "booking_id": "B01226",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01227",
+    "booking_id": "B01227",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01228",
+    "booking_id": "B01228",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01229",
+    "booking_id": "B01229",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01230",
+    "booking_id": "B01230",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01231",
+    "booking_id": "B01231",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01232",
+    "booking_id": "B01232",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01233",
+    "booking_id": "B01233",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01234",
+    "booking_id": "B01234",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01235",
+    "booking_id": "B01235",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01236",
+    "booking_id": "B01236",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01237",
+    "booking_id": "B01237",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01238",
+    "booking_id": "B01238",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01239",
+    "booking_id": "B01239",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01240",
+    "booking_id": "B01240",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01241",
+    "booking_id": "B01241",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01242",
+    "booking_id": "B01242",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01243",
+    "booking_id": "B01243",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01244",
+    "booking_id": "B01244",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01245",
+    "booking_id": "B01245",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01246",
+    "booking_id": "B01246",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01247",
+    "booking_id": "B01247",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01248",
+    "booking_id": "B01248",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01249",
+    "booking_id": "B01249",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01250",
+    "booking_id": "B01250",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01251",
+    "booking_id": "B01251",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01252",
+    "booking_id": "B01252",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01253",
+    "booking_id": "B01253",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01254",
+    "booking_id": "B01254",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01255",
+    "booking_id": "B01255",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01256",
+    "booking_id": "B01256",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01257",
+    "booking_id": "B01257",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01258",
+    "booking_id": "B01258",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01259",
+    "booking_id": "B01259",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01260",
+    "booking_id": "B01260",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01261",
+    "booking_id": "B01261",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01262",
+    "booking_id": "B01262",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01263",
+    "booking_id": "B01263",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01264",
+    "booking_id": "B01264",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01265",
+    "booking_id": "B01265",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01266",
+    "booking_id": "B01266",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01267",
+    "booking_id": "B01267",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01268",
+    "booking_id": "B01268",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01269",
+    "booking_id": "B01269",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01270",
+    "booking_id": "B01270",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01271",
+    "booking_id": "B01271",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01272",
+    "booking_id": "B01272",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01273",
+    "booking_id": "B01273",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01274",
+    "booking_id": "B01274",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01275",
+    "booking_id": "B01275",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01276",
+    "booking_id": "B01276",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01277",
+    "booking_id": "B01277",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01278",
+    "booking_id": "B01278",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01279",
+    "booking_id": "B01279",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01280",
+    "booking_id": "B01280",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01281",
+    "booking_id": "B01281",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01282",
+    "booking_id": "B01282",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01283",
+    "booking_id": "B01283",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01284",
+    "booking_id": "B01284",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01285",
+    "booking_id": "B01285",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01286",
+    "booking_id": "B01286",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01287",
+    "booking_id": "B01287",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01288",
+    "booking_id": "B01288",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01289",
+    "booking_id": "B01289",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01290",
+    "booking_id": "B01290",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01291",
+    "booking_id": "B01291",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01292",
+    "booking_id": "B01292",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01293",
+    "booking_id": "B01293",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01294",
+    "booking_id": "B01294",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01295",
+    "booking_id": "B01295",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01296",
+    "booking_id": "B01296",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01297",
+    "booking_id": "B01297",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01298",
+    "booking_id": "B01298",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01299",
+    "booking_id": "B01299",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01300",
+    "booking_id": "B01300",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01301",
+    "booking_id": "B01301",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01302",
+    "booking_id": "B01302",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01303",
+    "booking_id": "B01303",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01304",
+    "booking_id": "B01304",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01305",
+    "booking_id": "B01305",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01306",
+    "booking_id": "B01306",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01307",
+    "booking_id": "B01307",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01308",
+    "booking_id": "B01308",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01309",
+    "booking_id": "B01309",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01310",
+    "booking_id": "B01310",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01311",
+    "booking_id": "B01311",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01312",
+    "booking_id": "B01312",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01313",
+    "booking_id": "B01313",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01314",
+    "booking_id": "B01314",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01315",
+    "booking_id": "B01315",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01316",
+    "booking_id": "B01316",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01317",
+    "booking_id": "B01317",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01318",
+    "booking_id": "B01318",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01319",
+    "booking_id": "B01319",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01320",
+    "booking_id": "B01320",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01321",
+    "booking_id": "B01321",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01322",
+    "booking_id": "B01322",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01323",
+    "booking_id": "B01323",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01324",
+    "booking_id": "B01324",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01325",
+    "booking_id": "B01325",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01326",
+    "booking_id": "B01326",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01327",
+    "booking_id": "B01327",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01328",
+    "booking_id": "B01328",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01329",
+    "booking_id": "B01329",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01330",
+    "booking_id": "B01330",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01331",
+    "booking_id": "B01331",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01332",
+    "booking_id": "B01332",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01333",
+    "booking_id": "B01333",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01334",
+    "booking_id": "B01334",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01335",
+    "booking_id": "B01335",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01336",
+    "booking_id": "B01336",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01337",
+    "booking_id": "B01337",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01338",
+    "booking_id": "B01338",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01339",
+    "booking_id": "B01339",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01340",
+    "booking_id": "B01340",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01341",
+    "booking_id": "B01341",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01342",
+    "booking_id": "B01342",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01343",
+    "booking_id": "B01343",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01344",
+    "booking_id": "B01344",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01345",
+    "booking_id": "B01345",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01346",
+    "booking_id": "B01346",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01347",
+    "booking_id": "B01347",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01348",
+    "booking_id": "B01348",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01349",
+    "booking_id": "B01349",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01350",
+    "booking_id": "B01350",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01351",
+    "booking_id": "B01351",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01352",
+    "booking_id": "B01352",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01353",
+    "booking_id": "B01353",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01354",
+    "booking_id": "B01354",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01355",
+    "booking_id": "B01355",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01356",
+    "booking_id": "B01356",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01357",
+    "booking_id": "B01357",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01358",
+    "booking_id": "B01358",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01359",
+    "booking_id": "B01359",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01360",
+    "booking_id": "B01360",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01361",
+    "booking_id": "B01361",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01362",
+    "booking_id": "B01362",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01363",
+    "booking_id": "B01363",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01364",
+    "booking_id": "B01364",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01365",
+    "booking_id": "B01365",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01366",
+    "booking_id": "B01366",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01367",
+    "booking_id": "B01367",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01368",
+    "booking_id": "B01368",
+    "amount": 8000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01369",
+    "booking_id": "B01369",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01370",
+    "booking_id": "B01370",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01371",
+    "booking_id": "B01371",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01372",
+    "booking_id": "B01372",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01373",
+    "booking_id": "B01373",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01374",
+    "booking_id": "B01374",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01375",
+    "booking_id": "B01375",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01376",
+    "booking_id": "B01376",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01377",
+    "booking_id": "B01377",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01378",
+    "booking_id": "B01378",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01379",
+    "booking_id": "B01379",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01380",
+    "booking_id": "B01380",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01381",
+    "booking_id": "B01381",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01382",
+    "booking_id": "B01382",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01383",
+    "booking_id": "B01383",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01384",
+    "booking_id": "B01384",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01385",
+    "booking_id": "B01385",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01386",
+    "booking_id": "B01386",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01387",
+    "booking_id": "B01387",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01388",
+    "booking_id": "B01388",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01389",
+    "booking_id": "B01389",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01390",
+    "booking_id": "B01390",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01391",
+    "booking_id": "B01391",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01392",
+    "booking_id": "B01392",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01393",
+    "booking_id": "B01393",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01394",
+    "booking_id": "B01394",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01395",
+    "booking_id": "B01395",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01396",
+    "booking_id": "B01396",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01397",
+    "booking_id": "B01397",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01398",
+    "booking_id": "B01398",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01399",
+    "booking_id": "B01399",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01400",
+    "booking_id": "B01400",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01401",
+    "booking_id": "B01401",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01402",
+    "booking_id": "B01402",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01403",
+    "booking_id": "B01403",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01404",
+    "booking_id": "B01404",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01405",
+    "booking_id": "B01405",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01406",
+    "booking_id": "B01406",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01407",
+    "booking_id": "B01407",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01408",
+    "booking_id": "B01408",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01409",
+    "booking_id": "B01409",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01410",
+    "booking_id": "B01410",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01411",
+    "booking_id": "B01411",
+    "amount": 13000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01412",
+    "booking_id": "B01412",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01413",
+    "booking_id": "B01413",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01414",
+    "booking_id": "B01414",
+    "amount": 6500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01415",
+    "booking_id": "B01415",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01416",
+    "booking_id": "B01416",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01417",
+    "booking_id": "B01417",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01418",
+    "booking_id": "B01418",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01419",
+    "booking_id": "B01419",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01420",
+    "booking_id": "B01420",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01421",
+    "booking_id": "B01421",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01422",
+    "booking_id": "B01422",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01423",
+    "booking_id": "B01423",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01424",
+    "booking_id": "B01424",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01425",
+    "booking_id": "B01425",
+    "amount": 4000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01426",
+    "booking_id": "B01426",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01427",
+    "booking_id": "B01427",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01428",
+    "booking_id": "B01428",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01429",
+    "booking_id": "B01429",
+    "amount": 19500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01430",
+    "booking_id": "B01430",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01431",
+    "booking_id": "B01431",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01432",
+    "booking_id": "B01432",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01433",
+    "booking_id": "B01433",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01434",
+    "booking_id": "B01434",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01435",
+    "booking_id": "B01435",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01436",
+    "booking_id": "B01436",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01437",
+    "booking_id": "B01437",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01438",
+    "booking_id": "B01438",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01439",
+    "booking_id": "B01439",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01440",
+    "booking_id": "B01440",
+    "amount": 0,
+    "status": "void",
+    "method": "Card"
+  },
+  {
+    "_id": "P01441",
+    "booking_id": "B01441",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01442",
+    "booking_id": "B01442",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01443",
+    "booking_id": "B01443",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01444",
+    "booking_id": "B01444",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01445",
+    "booking_id": "B01445",
+    "amount": 4000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01446",
+    "booking_id": "B01446",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01447",
+    "booking_id": "B01447",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01448",
+    "booking_id": "B01448",
+    "amount": 16000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01449",
+    "booking_id": "B01449",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01450",
+    "booking_id": "B01450",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01451",
+    "booking_id": "B01451",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01452",
+    "booking_id": "B01452",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01453",
+    "booking_id": "B01453",
+    "amount": 10000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01454",
+    "booking_id": "B01454",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01455",
+    "booking_id": "B01455",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01456",
+    "booking_id": "B01456",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01457",
+    "booking_id": "B01457",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01458",
+    "booking_id": "B01458",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01459",
+    "booking_id": "B01459",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01460",
+    "booking_id": "B01460",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01461",
+    "booking_id": "B01461",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01462",
+    "booking_id": "B01462",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01463",
+    "booking_id": "B01463",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01464",
+    "booking_id": "B01464",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01465",
+    "booking_id": "B01465",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01466",
+    "booking_id": "B01466",
+    "amount": 8000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01467",
+    "booking_id": "B01467",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01468",
+    "booking_id": "B01468",
+    "amount": 5000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01469",
+    "booking_id": "B01469",
+    "amount": 20000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01470",
+    "booking_id": "B01470",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01471",
+    "booking_id": "B01471",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01472",
+    "booking_id": "B01472",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01473",
+    "booking_id": "B01473",
+    "amount": 19500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01474",
+    "booking_id": "B01474",
+    "amount": 12500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01475",
+    "booking_id": "B01475",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01476",
+    "booking_id": "B01476",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01477",
+    "booking_id": "B01477",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01478",
+    "booking_id": "B01478",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01479",
+    "booking_id": "B01479",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01480",
+    "booking_id": "B01480",
+    "amount": 0,
+    "status": "void",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01481",
+    "booking_id": "B01481",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01482",
+    "booking_id": "B01482",
+    "amount": 32500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01483",
+    "booking_id": "B01483",
+    "amount": 5000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01484",
+    "booking_id": "B01484",
+    "amount": 12000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01485",
+    "booking_id": "B01485",
+    "amount": 13000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01486",
+    "booking_id": "B01486",
+    "amount": 10000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01487",
+    "booking_id": "B01487",
+    "amount": 12000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01488",
+    "booking_id": "B01488",
+    "amount": 26000,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01489",
+    "booking_id": "B01489",
+    "amount": 7500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01490",
+    "booking_id": "B01490",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01491",
+    "booking_id": "B01491",
+    "amount": 6500,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01492",
+    "booking_id": "B01492",
+    "amount": 2500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01493",
+    "booking_id": "B01493",
+    "amount": 20000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01494",
+    "booking_id": "B01494",
+    "amount": 32500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01495",
+    "booking_id": "B01495",
+    "amount": 2500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01496",
+    "booking_id": "B01496",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01497",
+    "booking_id": "B01497",
+    "amount": 26000,
+    "status": "paid",
+    "method": "UPI"
+  },
+  {
+    "_id": "P01498",
+    "booking_id": "B01498",
+    "amount": 12500,
+    "status": "paid",
+    "method": "Cash"
+  },
+  {
+    "_id": "P01499",
+    "booking_id": "B01499",
+    "amount": 16000,
+    "status": "paid",
+    "method": "Card"
+  },
+  {
+    "_id": "P01500",
+    "booking_id": "B01500",
+    "amount": 0,
+    "status": "void",
+    "method": "Cash"
+  }
+]

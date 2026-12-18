@@ -1,0 +1,23 @@
+[
+  {
+    "$match": {
+      "rating": {
+        "$gte": 1,
+        "$lte": 5
+      }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$rating",
+      "reviews": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  }
+]

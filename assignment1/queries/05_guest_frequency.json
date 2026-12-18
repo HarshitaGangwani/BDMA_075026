@@ -1,0 +1,42 @@
+[
+  {
+    "$match": {
+      "status": "completed"
+    }
+  },
+  {
+    "$group": {
+      "_id": "$guest_id",
+      "stays": {
+        "$sum": 1
+      }
+    }
+  },
+  {
+    "$lookup": {
+      "from": "Guests",
+      "localField": "_id",
+      "foreignField": "_id",
+      "as": "guest"
+    }
+  },
+  {
+    "$unwind": "$guest"
+  },
+  {
+    "$project": {
+      "_id": 1,
+      "name": "$guest.name",
+      "stays": 1
+    }
+  },
+  {
+    "$sort": {
+      "stays": -1,
+      "_id": 1
+    }
+  },
+  {
+    "$limit": 10
+  }
+]

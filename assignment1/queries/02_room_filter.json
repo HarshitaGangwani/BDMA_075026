@@ -1,0 +1,25 @@
+[
+  {
+    "$match": {
+      "room_type": "Deluxe",
+      "capacity": {
+        "$gte": 3
+      }
+    }
+  },
+  {
+    "$project": {
+      "_id": 1,
+      "room_number": 1,
+      "nightly_rate": 1
+    }
+  },
+  {
+    "$sort": {
+      "room_number": 1
+    }
+  },
+  {
+    "$limit": 10
+  }
+]

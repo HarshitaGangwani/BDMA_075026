@@ -1,0 +1,51 @@
+{
+  "method": "Independent checks on raw and cleaned source JSON, not Compass shell output",
+  "before": {
+    "counts": {
+      "Payments": 1500,
+      "Guests": 500,
+      "Bookings": 1500,
+      "Reviews": 800,
+      "Rooms": 80
+    },
+    "duplicate_ids": 0,
+    "duplicate_room_numbers": 0,
+    "duplicate_payment_bookings": 0,
+    "duplicate_review_bookings": 0,
+    "blank_city": 1,
+    "whitespace_city": 1,
+    "uppercase_email": 1,
+    "invalid_channel": 1,
+    "invalid_rating": 1,
+    "unknown_rating": 0,
+    "invalid_stay": 0,
+    "broken_references": 0,
+    "inconsistent_booking_value": 0,
+    "inconsistent_payment": 0,
+    "invalid_review_date_or_status": 0
+  },
+  "after": {
+    "counts": {
+      "Payments": 1500,
+      "Guests": 500,
+      "Bookings": 1500,
+      "Reviews": 800,
+      "Rooms": 80
+    },
+    "duplicate_ids": 0,
+    "duplicate_room_numbers": 0,
+    "duplicate_payment_bookings": 0,
+    "duplicate_review_bookings": 0,
+    "blank_city": 0,
+    "whitespace_city": 0,
+    "uppercase_email": 0,
+    "invalid_channel": 0,
+    "invalid_rating": 0,
+    "unknown_rating": 1,
+    "invalid_stay": 0,
+    "broken_references": 0,
+    "inconsistent_booking_value": 0,
+    "inconsistent_payment": 0,
+    "invalid_review_date_or_status": 0
+  }
+}

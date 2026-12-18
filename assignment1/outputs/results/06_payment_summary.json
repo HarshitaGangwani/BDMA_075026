@@ -1,0 +1,10 @@
+[{
+  "_id": "paid",
+  "payments": 1350,
+  "amount": 17918500
+},
+{
+  "_id": "void",
+  "payments": 150,
+  "amount": 0
+}]

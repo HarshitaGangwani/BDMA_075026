@@ -1,0 +1,45 @@
+{
+  "Payments": {
+    "_id": "P00001",
+    "booking_id": "B00001",
+    "amount": 7500,
+    "status": "paid",
+    "method": "UPI"
+  },
+  "Guests": {
+    "_id": "G0001",
+    "name": "Fictional Guest 0001",
+    "city": "Delhi",
+    "email": "guest0001@example.invalid"
+  },
+  "Bookings": {
+    "_id": "B00001",
+    "guest_id": "G0001",
+    "room_id": "R001",
+    "check_in": {
+      "$date": "2025-01-04T00:00:00Z"
+    },
+    "check_out": {
+      "$date": "2025-01-07T00:00:00Z"
+    },
+    "nights": 3,
+    "status": "completed",
+    "booking_channel": "Direct",
+    "booking_value": 7500
+  },
+  "Reviews": {
+    "_id": "V0001",
+    "booking_id": "B00001",
+    "rating": null,
+    "review_date": {
+      "$date": "2025-01-08T00:00:00Z"
+    }
+  },
+  "Rooms": {
+    "_id": "R001",
+    "room_number": 101,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  }
+}

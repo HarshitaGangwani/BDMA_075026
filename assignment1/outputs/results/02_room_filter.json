@@ -1,0 +1,50 @@
+[{
+  "_id": "R002",
+  "room_number": 102,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R005",
+  "room_number": 105,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R008",
+  "room_number": 108,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R011",
+  "room_number": 111,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R014",
+  "room_number": 114,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R017",
+  "room_number": 117,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R020",
+  "room_number": 120,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R023",
+  "room_number": 123,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R026",
+  "room_number": 126,
+  "nightly_rate": 4000
+},
+{
+  "_id": "R029",
+  "room_number": 129,
+  "nightly_rate": 4000
+}]

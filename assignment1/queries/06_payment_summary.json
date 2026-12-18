@@ -1,0 +1,18 @@
+[
+  {
+    "$group": {
+      "_id": "$status",
+      "payments": {
+        "$sum": 1
+      },
+      "amount": {
+        "$sum": "$amount"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "_id": 1
+    }
+  }
+]

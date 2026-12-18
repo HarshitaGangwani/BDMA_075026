@@ -1,0 +1,34 @@
+[
+  {
+    "$match": {
+      "status": "completed"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "Rooms",
+      "localField": "room_id",
+      "foreignField": "_id",
+      "as": "room"
+    }
+  },
+  {
+    "$unwind": "$room"
+  },
+  {
+    "$group": {
+      "_id": "$room.room_type",
+      "bookings": {
+        "$sum": 1
+      },
+      "revenue": {
+        "$sum": "$booking_value"
+      }
+    }
+  },
+  {
+    "$sort": {
+      "revenue": -1
+    }
+  }
+]

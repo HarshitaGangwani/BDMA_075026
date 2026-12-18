@@ -1,61 +1,38 @@
-# Assignment 1 — MongoDB Data Modelling and Querying
+# Assignment 1 — Hotel Management
+**Harshita Gangwani | 075026 | Section K**
 
-## Objective
-Create a dataset for a real-world domain, organise it in MongoDB, explain the data model, clean and validate the data, and demonstrate useful queries.
+## Dataset — Hotel Management
+Self-created synthetic dataset for a fictional hotel, covering 2025 bookings. All guest identities are fictional. Database: `Hotel_Data`. The study demonstrates data modeling, cleaning, validation and MongoDB queries for hotel operations.
 
-**Important:** The domain and dataset have not yet been selected. Do not invent observations or describe synthetic records as real.
+| Collection | Documents | Main parameters |
+|---|---:|---|
+| Guests | 500 | _id, name, city, email |
+| Rooms | 80 | _id, room_number, room_type, nightly_rate, capacity |
+| Bookings | 1,500 | _id, guest_id, room_id, check_in, check_out, nights, status, booking_channel, booking_value |
+| Payments | 1,500 | _id, booking_id, amount, status, method |
+| Reviews | 800 | _id, booking_id, rating, review_date |
+| **Total** | **4,380** | |
 
-## Work to complete
+[Raw dataset](data/raw/) · [Cleaned dataset](data/cleaned/) · [Generation method](documentation/generation.md) · [Data dictionary](documentation/data_dictionary.md) · [Sample documents](documentation/sample_documents.json)
 
-### 1. Domain and dataset
-- [ ] Explain the selected real-world domain and why it is suitable.
-- [ ] Cite the dataset source and URL.
-- [ ] Record licence/usage conditions, coverage period, unit of observation, and collection method.
-- [ ] State whether records are real, anonymised, or synthetic.
+## Relationships
+Guests and Rooms each link to many Bookings. Each booking has one payment and may have one review. [Relationship model and explanation](documentation/relationships.md).
 
-### 2. Data model
-- [ ] Identify collections/entities and justify the structure.
-- [ ] Define unique identifiers and relationships.
-- [ ] Include a relationship diagram or relationship table.
-- [ ] Show representative MongoDB documents.
-- [ ] Create a data dictionary: field, meaning, type, example, and validation rule.
+## Cleaning
+Five intentional errors were corrected: blank city, whitespace, uppercase email, inconsistent channel and invalid rating. No records were removed; one invalid rating is retained as null. [Cleaning log](documentation/cleaning.md) · [Source validation results](outputs/source_validation.json).
 
-### 3. Cleaning and validation
-- [ ] Check missing values, duplicates, inconsistent formats, invalid values, and relationship integrity.
-- [ ] Explain cleaning decisions in a cleaning log.
-- [ ] Record before/after record counts.
-- [ ] Preserve the original dataset where the licence permits.
+## Analysis — final insights
+- 90% of bookings were completed; 10% were cancelled.
+- The ten highest-value completed bookings were ₹32,500 each.
+- The filtered Deluxe rooms cost ₹4,000 per night and accommodate three guests.
+- Suites contributed ₹88,20,500, Deluxe ₹56,68,000 and Standard ₹34,30,000; each had 450 completed bookings.
+- The top ten guests each had three completed stays.
+- Paid revenue was ₹1,79,18,500, reconciling exactly with completed bookings; cancelled bookings had zero paid value.
+- 799 valid reviews averaged 3.00/5; 311 had ratings of 4 or 5.
 
-### 4. MongoDB implementation and queries
-- [ ] Provide runnable database/collection creation and insertion commands.
-- [ ] Explain setup/import steps and required software.
-- [ ] Include queries for filtering, projection, sorting, counts, and relationship-aware analysis.
-- [ ] Explain each important query and its output.
+[Analysis report](analysis_report.md) · [Runnable queries](queries/) · [Actual Compass JSON outputs](outputs/results/) · [Seven query screenshots](screenshots/) · [Reconciliation](outputs/reconciliation.json)
 
-### 5. Interpretation
-- [ ] Explain what outputs show and why they matter.
-- [ ] State assumptions and limitations.
-- [ ] Ensure another person can reproduce the work from the instructions.
+## Reproduce
+Import the raw JSON in Compass or run `mongosh "<private URI>" --file queries/create.js` from this folder in an empty Hotel_Data database. Run validate.js, clean.js, validate.js again and analysis.js (or each JSON pipeline in Compass). Keep the connection string private. [Execution guide](documentation/execution_guide.md).
 
-## Folder guide
-- `data/raw/`: original permitted data or instructions to obtain it.
-- `data/cleaned/`: cleaned data or reproducible cleaning output.
-- `documentation/`: data dictionary, model diagram, and cleaning log.
-- `queries/`: runnable MongoDB scripts.
-- `outputs/`: query outputs and explanations.
-
-## Execution instructions
-Once the dataset and MongoDB environment are chosen, document the MongoDB version, database/collection names, data import steps, script execution order, and expected outputs.
-
-Keep credentials outside committed files. Use environment variables or a local ignored configuration file.
-
-## AI-use disclosure
-Record which AI tools assisted with brainstorming, code, debugging, analysis, or editing. Verify all code and be able to explain the submitted work.
-
-## Final checklist
-- [ ] Domain and dataset source documented.
-- [ ] Model, relationships, sample documents, and data dictionary included.
-- [ ] Cleaning and validation evidence included.
-- [ ] Before/after counts reported.
-- [ ] Queries run and outputs interpreted.
-- [ ] Limitations and AI disclosure included.
+The synthetic source does not represent actual demand or customer loyalty. Actual query results were executed by the student in Compass; the source checks are independent file-level calculations. AI assisted with synthetic data generation, query design, reconciliation and documentation.

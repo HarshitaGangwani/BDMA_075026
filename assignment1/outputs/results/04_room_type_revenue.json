@@ -1,0 +1,15 @@
+[{
+  "_id": "Suite",
+  "bookings": 450,
+  "revenue": 8820500
+},
+{
+  "_id": "Deluxe",
+  "bookings": 450,
+  "revenue": 5668000
+},
+{
+  "_id": "Standard",
+  "bookings": 450,
+  "revenue": 3430000
+}]

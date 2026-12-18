@@ -1,0 +1,40 @@
+{
+  "method": "Independent calculation from provided cleaned JSON; compared with student Compass export; not a live database run by the assistant.",
+  "queries": [
+    {
+      "query": "01_completed_bookings",
+      "rows": 10,
+      "exact_match": true
+    },
+    {
+      "query": "02_room_filter",
+      "rows": 10,
+      "exact_match": true
+    },
+    {
+      "query": "03_status_counts",
+      "rows": 2,
+      "exact_match": true
+    },
+    {
+      "query": "04_room_type_revenue",
+      "rows": 3,
+      "exact_match": true
+    },
+    {
+      "query": "05_guest_frequency",
+      "rows": 10,
+      "exact_match": true
+    },
+    {
+      "query": "06_payment_summary",
+      "rows": 2,
+      "exact_match": true
+    },
+    {
+      "query": "07_review_ratings",
+      "rows": 5,
+      "exact_match": true
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+[
+  {
+    "_id": "R001",
+    "room_number": 101,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R002",
+    "room_number": 102,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R003",
+    "room_number": 103,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R004",
+    "room_number": 104,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R005",
+    "room_number": 105,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R006",
+    "room_number": 106,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R007",
+    "room_number": 107,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R008",
+    "room_number": 108,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R009",
+    "room_number": 109,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R010",
+    "room_number": 110,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R011",
+    "room_number": 111,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R012",
+    "room_number": 112,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R013",
+    "room_number": 113,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R014",
+    "room_number": 114,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R015",
+    "room_number": 115,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R016",
+    "room_number": 116,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R017",
+    "room_number": 117,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R018",
+    "room_number": 118,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R019",
+    "room_number": 119,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R020",
+    "room_number": 120,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R021",
+    "room_number": 121,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R022",
+    "room_number": 122,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R023",
+    "room_number": 123,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R024",
+    "room_number": 124,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R025",
+    "room_number": 125,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R026",
+    "room_number": 126,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R027",
+    "room_number": 127,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R028",
+    "room_number": 128,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R029",
+    "room_number": 129,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R030",
+    "room_number": 130,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R031",
+    "room_number": 131,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R032",
+    "room_number": 132,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R033",
+    "room_number": 133,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R034",
+    "room_number": 134,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R035",
+    "room_number": 135,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R036",
+    "room_number": 136,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R037",
+    "room_number": 137,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R038",
+    "room_number": 138,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R039",
+    "room_number": 139,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R040",
+    "room_number": 140,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R041",
+    "room_number": 141,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R042",
+    "room_number": 142,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R043",
+    "room_number": 143,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R044",
+    "room_number": 144,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R045",
+    "room_number": 145,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R046",
+    "room_number": 146,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R047",
+    "room_number": 147,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R048",
+    "room_number": 148,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R049",
+    "room_number": 149,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R050",
+    "room_number": 150,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R051",
+    "room_number": 151,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R052",
+    "room_number": 152,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R053",
+    "room_number": 153,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R054",
+    "room_number": 154,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R055",
+    "room_number": 155,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R056",
+    "room_number": 156,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R057",
+    "room_number": 157,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R058",
+    "room_number": 158,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R059",
+    "room_number": 159,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R060",
+    "room_number": 160,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R061",
+    "room_number": 161,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R062",
+    "room_number": 162,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R063",
+    "room_number": 163,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R064",
+    "room_number": 164,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R065",
+    "room_number": 165,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R066",
+    "room_number": 166,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R067",
+    "room_number": 167,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R068",
+    "room_number": 168,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R069",
+    "room_number": 169,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R070",
+    "room_number": 170,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R071",
+    "room_number": 171,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R072",
+    "room_number": 172,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R073",
+    "room_number": 173,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R074",
+    "room_number": 174,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R075",
+    "room_number": 175,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R076",
+    "room_number": 176,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R077",
+    "room_number": 177,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  },
+  {
+    "_id": "R078",
+    "room_number": 178,
+    "room_type": "Suite",
+    "nightly_rate": 6500,
+    "capacity": 4
+  },
+  {
+    "_id": "R079",
+    "room_number": 179,
+    "room_type": "Standard",
+    "nightly_rate": 2500,
+    "capacity": 2
+  },
+  {
+    "_id": "R080",
+    "room_number": 180,
+    "room_type": "Deluxe",
+    "nightly_rate": 4000,
+    "capacity": 3
+  }
+]
