@@ -2,7 +2,7 @@
 
 Harshita Gangwani | 075026 | Section K
 
-Dataset: [Food Delivery NoSQL Database (MongoDB)](https://www.kaggle.com/datasets/generaterealdata/food-delivery-nosql-database-mongodb) (synthetic).
+Dataset: [Food Delivery Database](https://www.kaggle.com/datasets/generaterealdata/food-delivery-nosql-database-mongodb) (synthetic).
 
 Problem Statements taken: 
 1. Restaurant and order fulfilment performance.
