@@ -45,7 +45,3 @@ The MongoDB Compass data model screenshot has also been included in the [screens
 - [Data validation report](documentation/data_validation.md)
 - [Database model and query screenshots](outputs/BDMA_Assignment2_Screenshots.zip)
 
-## Reproducibility and limitations
-Download the linked dataset and import its MongoDB JSON files into Food_Delivery_Project using Compass. Map couriers.json, customers.json, orders.json, restaurants.json, restaurant_menu_items.json and reviews.json to the six collection names above, preserving BSON types. Run queries 1–9 from analysis.js in mongosh or Compass and compare with results.json. Sales and customer queries filter delivered orders; delivery duration uses valid positive date differences; completion ranking uses a 500-order minimum. Source checks found no duplicate IDs or violations in the tested relationships; no records were removed. Food sales are subtotals, not profit; repeat share is not fixed-window retention. Findings describe synthetic data, not real market behaviour.
-
-AI assisted with query design and documentation; queries were executed in Compass by the student.
