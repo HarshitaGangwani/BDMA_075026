@@ -45,4 +45,4 @@ The MongoDB Compass data model screenshot has also been included in the [screens
 - [Data validation report](documentation/data_validation.md)
 - [Database model and query screenshots](outputs/BDMA_Assignment2_Screenshots.zip)
 
-AI was used to assist with query design, result verification and documentation; MongoDB queries were executed by the student.
+The student selected the food delivery dataset, refined the business problem statements and executed and exported the MongoDB queries; AI assisted with query development, verification and documentation.
