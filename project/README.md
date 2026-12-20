@@ -1,7 +1,5 @@
 # Food Delivery Analytics with MongoDB: Group Project
 
-**Shared team work:** this folder is a copy of the [original group submission](https://github.com/KinchitKharb-075030/DBMS-075030/tree/main/Group%20Project), maintained by Kinchit Kharb. All members retain their listed contributions. Harshita Gangwani's individual contribution is [Restaurant market opportunities](members/075026_Harshita_Gangwani/).
-
 A team project on one food delivery dataset (Kaggle) stored in **MongoDB Atlas**. Each member turned one business question into MongoDB queries and aggregation pipelines, checked the results against the source data, showed them in a **MongoDB Atlas Charts** dashboard and wrote down what the result means, what to do about it and what the data cannot show.
 
 ## Team
